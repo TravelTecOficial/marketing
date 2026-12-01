@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.7 — 01/12/2026
+- Diagnóstico IA: sem CNPJ ou CADASTUR válido, bloqueia (não vendemos para pessoa física).
+
 ## v2026.12.6 — 01/12/2026
 - Etapa 2 redesenhada: apelos de marca rejeitados; novo desenho do diagnóstico grátis "O que o ChatGPT fala da sua agência de viagens" (anúncio problema/solução, landing com app DataForSEO, validação CADASTUR/CNPJ). Só documento: `iscas/diagnostico-ia.md`.
 - Rascunho do Meta continua sem publicar.

@@ -31,8 +31,7 @@ Nome, agência de viagens, CADASTUR **ou** CNPJ, cidade, site, WhatsApp, e-mail.
   - O arquivo é um XLSX com o código do certificado e o CNPJ.
   - Defasagem de cerca de 3 meses.
   - A confirmar: se o arquivo traz a situação (ativo ou vencido).
-- **Não encontrado:** segue e fica marcado como "não validado" no CRM. *(sugestão, falta confirmar com o Daniel)*
+- **Não encontrado:** bloqueado, não gera diagnóstico. Sem CNPJ ou CADASTUR válido não é cliente; não vendemos para pessoa física (decisão do Daniel, 01/12/2026).
 
 ## Pendências (Daniel)
-- Confirmar o tratamento de "não validado".
 - OK para começar a construir.
