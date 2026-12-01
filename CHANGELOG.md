@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.8 — 01/12/2026
+- Diagnóstico IA: basta CNPJ ativo na Receita (sem filtro de CNAE) ou CADASTUR.
+
 ## v2026.12.7 — 01/12/2026
 - Diagnóstico IA: sem CNPJ ou CADASTUR válido, bloqueia (não vendemos para pessoa física).
 

@@ -26,7 +26,7 @@ Mostrar o problema e a solução, independente de a Travel Tec fazer ou não. A 
 Nome, agência de viagens, CADASTUR **ou** CNPJ, cidade, site, WhatsApp, e-mail.
 
 ## 4. Validação
-- **CNPJ:** consulta em tempo real na BrasilAPI/Receita. A atividade deve ser CNAE 7911-2/00.
+- **CNPJ:** consulta em tempo real na BrasilAPI/Receita. Basta estar ativo; não filtrar por CNAE (decisão do Daniel, 01/12/2026).
 - **CADASTUR:** comparar com os dados abertos trimestrais (dados.turismo.gov.br/dataset/agencia-de-turismo).
   - O arquivo é um XLSX com o código do certificado e o CNPJ.
   - Defasagem de cerca de 3 meses.
