@@ -11,7 +11,7 @@ Hoje: o ChatGPT é o canal que mais converte; no Google a Travel Tec só aparece
 | # | Etapa | Status |
 |---|---|---|
 | 1 | Google Ads (pesquisa) — "site para agência de viagens" | **No ar desde 01/12/2026 (R$ 15/dia, 30 dias)** |
-| 2 | Instagram (Meta Ads) — marca e público + públicos de remarketing | **Montada em rascunho (01/12), aguardando OK para publicar. Proposta pronta (01/12), aguardando aprovação** — `meta-ads/etapa2-instagram.md` |
+| 2 | Instagram (Meta Ads) — marca e público + públicos de remarketing | **Apelos de marca rejeitados (01/12); rascunho do Meta NÃO publicado. Novo desenho: diagnóstico grátis "O que o ChatGPT fala da sua agência de viagens"** — `iscas/diagnostico-ia.md` |
 | 3 | Duas iscas de diagnóstico gratuito (IAs/ChatGPT e Google Maps): piloto → páginas → fluxo 48 h | Não iniciada |
 | 4 | Relatório de evolução toda sexta às 8h (Artifact) + tarefa recorrente | Não iniciada |
 
@@ -58,3 +58,10 @@ Resumo (01/12/2026):
 
 ## Etapa 2 — montada (01/12/2026, rascunho, R$ 0 gasto)
 Campanha 120253921854120127 (R$ 10/dia, até 31/12), 3 anúncios, 4 públicos de remarketing; campanha antiga de engajamento pausada. Detalhes em `meta-ads/etapa2-instagram.md`. Próximo: OK do Daniel para publicar.
+
+## Etapa 2 — redesenho (01/12/2026)
+Daniel rejeitou os apelos de marca ("conversa fiada, sem solução"). Novo desenho:
+- Anúncio (vídeo/carrossel) com problema e solução: ChatGPT não indica a agência de viagens → site claro, citações externas, dados consistentes.
+- CTA para a landing com app que gera o diagnóstico na hora (DataForSEO). Validação por CADASTUR ou CNPJ, e 1 pesquisa por agência de viagens.
+- Detalhes: `iscas/diagnostico-ia.md`. Nada construído. O rascunho do Meta (120253921854120127) continua sem publicar.
+- Regra: diante de crítica, ouvir e perguntar antes de propor.
