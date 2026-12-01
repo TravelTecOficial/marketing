@@ -1,0 +1,81 @@
+# Etapa 1 — Google Ads (pesquisa): "site para agência de viagens"
+
+Análise de 01/12/2026. Conta Google Ads: Travel Tec Sistemas Ltda (1972578256). Nada foi criado nem ativado.
+
+## 1. Palavras-chave (Planejador do Google Ads, Brasil, média mensal)
+| Palavra-chave | Buscas/mês | Concorrência | Lance topo (R$) | Proposta |
+|---|---|---|---|---|
+| site para agência de viagens | 70 | média | 7,15 – 30,88 | Grupo Site · frase + exata |
+| site de agencia de viagens | 110 | alta | 0,92 – 3,52 | Grupo Site · só exata (mistura com quem procura agência para viajar) |
+| site agencia de viagens | 40 | média | 1,25 – 4,13 | Grupo Site · exata |
+| marketing para agência de viagens | 40 | média | 4,78 – 26,37 | Grupo Site · frase |
+| marketing digital para agência de viagens | 10 | alta | – | Grupo Site · frase |
+| criar site para agencia de turismo | 10 | alta | – | Grupo Site · frase |
+| site para agencia de turismo | 10 | média | 2,44 – 17,96 | Grupo Site · frase |
+| sistema para agência de viagens (e variações) | 170 | alta | 5,19 – 21,37 | Grupo Sistema/CRM · frase (teste) |
+| sistema para agência de turismo | 30 | alta | 4,14 – 19,16 | Grupo Sistema/CRM · frase |
+| crm para agência de viagens | 20 | alta | 4,55 – 22,05 | Grupo Sistema/CRM · exata |
+
+Leitura: o núcleo "site/marketing" soma ~200 buscas/mês. "Sistema" tem mais volume, mas parte quer sistema de gestão/emissão (ERP); entra como teste com lance menor.
+
+## 2. Negativas (lista da campanha)
+grátis, gratuito, free, curso, vaga, emprego, estágio, salário, como abrir, abrir agência, franquia, tcc, faculdade, pdf, modelo, template, wix, html, wordpress grátis, logo, nomes, cvc, decolar, 123milhas, hurb, maxmilhas, passagem, passagens, pacote, pacotes, hotel, cruzeiro, confiáveis, reclame aqui, golpe, urubu, site urbano, consolidadora, login, entrar.
+(Revisar os termos de pesquisa reais a cada 3 dias na primeira semana.)
+
+## 3. Orçamento (teste de 30 dias)
+- **R$ 30/dia → até ≈ R$ 900 no mês.** Lance: Maximizar cliques com teto de CPC R$ 12 nas 2 primeiras semanas; depois Maximizar conversões se houver ≥ 15 conversões.
+- Estimativa: 60–120 cliques; com 5% de conversão, 3–6 leads. Meta de custo por lead: até R$ 200.
+- Região: Brasil. Idioma: português. Só Rede de Pesquisa (sem parceiros de pesquisa e sem Display).
+- Histórico da conta: 4 campanhas antigas removidas (R$ 5 a R$ 30/dia) e "[BRASIL] - [TRAVEL TEC] - Search - Intencao Direta" pausada (R$ 20/dia). A nova campanha seria criada do zero, pausada.
+
+## 4. Anúncio RSA (rascunho, grupo Site)
+Destino: https://traveltec.com.br/sites-para-agencias-de-viagens/?utm_source=google&utm_medium=cpc&utm_campaign=sites-agencias
+
+Títulos (≤ 30):
+1. Site para Agência de Viagens (fixar na posição 1)
+2. Sites com Cotação e CRM
+3. Especialistas em Turismo
+4. 30 Anos no Turismo
+5. +160 Agências de Viagens
+6. Receba Cotações 24 Horas
+7. Apareça no Google e nas IAs
+8. Roteiros com 1 Clique
+9. Locação por R$ 270/mês
+10. Compre em 4x de R$ 400
+11. Hospedagem Inclusa
+12. 6 Sistemas Prontos p/ Vender
+13. Não Dependa Só do Instagram
+14. Veja Sites de Clientes Reais
+15. Fale com um Especialista
+
+Descrições (≤ 90):
+1. Site profissional para a sua agência de viagens com cotação, roteiros e CRM integrado.
+2. Cada pedido chega no CRM com destino, datas e a origem do cliente. Peça sua proposta.
+3. Venda por R$ 1.600 em até 4x ou locação por R$ 270/mês com conteúdo e hospedagem.
+4. 30 anos no turismo e mais de 160 agências de viagens atendidas. Fale no WhatsApp.
+
+Grupo Sistema/CRM: mesmo anúncio com título 1 "Sistema para Agência de Viagens" e título 2 "CRM para Agência de Viagens".
+Extensões sugeridas: sitelinks (Preços, Portfólio, Os 6 sistemas, Fale no WhatsApp), frases de destaque (Hospedagem inclusa, SEO + GEO, Atualizações sem custo extra), snippet "Tipos: Cotação, Roteiros, Passeios, Destinos, Experiências, Eventos".
+
+## 5. Página de destino `/sites-para-agencias-de-viagens/` (lida em 01/12/2026)
+Pronta para converter: H1 claro, preços visíveis (venda e locação), portfólio com 9 sites reais, 2 avaliações Google 5,0, formulário curto + botão WhatsApp, FAQ, CTA repetido.
+Ajustes recomendados (não bloqueiam):
+- Prazo de entrega ainda não aparece (dúvida comum antes de pedir proposta).
+- 30 dias de GA4: 26 sessões na página, 2 eventos de lead — base pequena; o teste do Ads vai dar o primeiro número confiável.
+
+## 6. Rastreamento (bloqueia a ativação)
+O que existe:
+- GA4: evento-chave `generate_lead`, disparado no GTM por 3 gatilhos: evento dataLayer, clique no WhatsApp e envio de formulário. Meta Pixel "Lead" nos mesmos gatilhos.
+- GA4 vinculado à conta do Ads 1972578256. Vinculador de conversões ativo no GTM.
+- Google Ads: conversão "Enviar formulário de lead" (AW-11381663117) como principal, com 1 conversão no total.
+
+Problemas:
+1. **Não há tag de conversão do Google Ads no GTM** → o Ads não vê formulário nem WhatsApp.
+2. Não existe conversão de WhatsApp no Ads.
+3. O `generate_lead` não separa formulário de WhatsApp e pode contar 2 vezes o mesmo envio (gatilho dataLayer + envio de formulário).
+4. 6 conversões antigas de campanha inteligente/YouTube ativas e zeradas (poluem a meta da conta).
+
+Proposta (só com OK):
+- Criar no Ads: "Lead – Formulário" (principal) e "Lead – WhatsApp" (secundária no início).
+- No GTM: 2 tags de conversão do Ads (formulário no gatilho de envio; WhatsApp no gatilho de clique), com conversões otimizadas usando e-mail/telefone do formulário; passar `lead_type` (formulario/whatsapp) no `generate_lead`; testar no modo de visualização e só então publicar.
+- Rebaixar para secundária a conversão antiga e as de campanha inteligente.
