@@ -1,5 +1,11 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.3 — 01/12/2026
+- Etapa 1 NO AR (OK do Daniel 11:08): campanha 24581918042 e anúncio ativados; R$ 15/dia por 30 dias (até ~31/12/2026).
+- GTM v196 publicada: conversões Ads "Lead Formulário (Sites)" e "Lead WhatsApp (Sites)" + acionador "LEAD - Click to Chat (plugin WhatsApp)". Testadas no preview por Daniel.
+- Workspace do GTM limpo antes: removidas sobras antigas (tags 244 e 298, variáveis 255 e 370), com OK do Daniel; publicação v195 não foi afetada.
+- Campanha: idioma português e local "Presença" aplicados.
+
 ## v2026.12.2 — 01/12/2026
 - Etapa 1 montada, tudo PAUSADO: campanha "[BRASIL] - [SITES AGÊNCIA DE VIAGENS] - Pesquisa - Teste 30 dias" (R$ 15/dia, Maximizar cliques com teto R$ 8, Brasil, só Pesquisa), grupo Site com 6 palavras, 40 negativas e 1 RSA.
 - Conversões no Google Ads: "Lead – Formulário (Sites)" e "Lead – WhatsApp (Sites)".
