@@ -65,3 +65,8 @@ Daniel rejeitou os apelos de marca ("conversa fiada, sem solução"). Novo desen
 - CTA para a landing com app que gera o diagnóstico na hora (DataForSEO). Validação por CADASTUR ou CNPJ, e 1 pesquisa por agência de viagens.
 - Detalhes: `iscas/diagnostico-ia.md`. Nada construído. O rascunho do Meta (120253921854120127) continua sem publicar.
 - Regra: diante de crítica, ouvir e perguntar antes de propor.
+
+## Etapa 2 — novo plano (01/12/2026, uma etapa por vez, com aprovação)
+1. Criativos orgânicos (Reels e carrosséis) no @traveltec_, sem verba, para testar interesse. **Em andamento:** narração do Reels 01 aprovada (`instagram/organico/reels-01-chatgpt-narracao.md`); próximo: lista de imagens/vídeos/música.
+2. Landing page completa. 3. App de diagnóstico na landing (`iscas/diagnostico-ia.md`). 4. Anúncios para a landing.
+Rascunho do Meta 120253921854120127 segue sem publicar.

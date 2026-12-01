@@ -1,5 +1,9 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.9 — 01/12/2026
+- Novo plano da Etapa 2 (Daniel): 1) criativos orgânicos no Instagram; 2) landing; 3) app; 4) anúncios — uma etapa por vez.
+- Narração final do Reels 01 (motion graphic) em `instagram/organico/reels-01-chatgpt-narracao.md`.
+
 ## v2026.12.8 — 01/12/2026
 - Diagnóstico IA: basta CNPJ ativo na Receita (sem filtro de CNAE) ou CADASTUR.
 
