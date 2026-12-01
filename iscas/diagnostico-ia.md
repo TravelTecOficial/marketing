@@ -22,6 +22,14 @@ Mostrar o problema e a solução, independente de a Travel Tec fazer ou não. A 
 - Limite: 1 pesquisa por agência de viagens.
 - Lead vai para o CRM via n8n.
 
+### Conteúdo da landing (veio da versão longa do Reels, aprovada por Daniel em 01/12/2026)
+- **Por que acontece:** a inteligência artificial não indica quem ela não conhece. Ela lê a internet: sites, avaliações, notícias. Se a sua agência de viagens só existe no Instagram, para a IA ela simplesmente não existe.
+- **Solução (três coisas):**
+  1. Site próprio e claro, dizendo quem você é, em que cidade está e o que vende.
+  2. Ser citado fora dele: Google Maps, avaliações de clientes, notícias e sites de turismo.
+  3. Os mesmos dados em todos os canais: nome, endereço e telefone, sem contradição.
+- **Travel Tec:** está há mais de 30 anos no mercado e já ajudou centenas de agências de viagens em seu marketing.
+
 ## 3. Campos
 Nome, agência de viagens, CADASTUR **ou** CNPJ, cidade, site, WhatsApp, e-mail.
 

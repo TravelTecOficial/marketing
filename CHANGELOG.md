@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.10 — 01/12/2026
+- Reels 01: narração encurtada (versão final do Daniel). A explicação e a solução foram para o conteúdo da landing em `iscas/diagnostico-ia.md`.
+
 ## v2026.12.9 — 01/12/2026
 - Novo plano da Etapa 2 (Daniel): 1) criativos orgânicos no Instagram; 2) landing; 3) app; 4) anúncios — uma etapa por vez.
 - Narração final do Reels 01 (motion graphic) em `instagram/organico/reels-01-chatgpt-narracao.md`.
