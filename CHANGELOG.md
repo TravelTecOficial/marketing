@@ -1,5 +1,9 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.4 — 01/12/2026
+- Etapa 2 (Instagram/Meta Ads, marca): proposta em `meta-ads/etapa2-instagram.md` (R$ 10/dia × 30 dias, público, 3 criativos, 5 públicos de remarketing). Nada criado.
+- GTM (rascunho, workspace 198): acionador "Click to Chat" ligado ao generate_lead (GA4), lead_dados (Server) e Lead (Meta); aguardando teste no preview para publicar.
+
 ## v2026.12.3 — 01/12/2026
 - Etapa 1 NO AR (OK do Daniel 11:08): campanha 24581918042 e anúncio ativados; R$ 15/dia por 30 dias (até ~31/12/2026).
 - GTM v196 publicada: conversões Ads "Lead Formulário (Sites)" e "Lead WhatsApp (Sites)" + acionador "LEAD - Click to Chat (plugin WhatsApp)". Testadas no preview por Daniel.

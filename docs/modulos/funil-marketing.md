@@ -1,6 +1,6 @@
 # Módulo: Funil de marketing da Travel Tec
 
-Versão do módulo: v2026.12.3 · Atualizado em 01/12/2026
+Versão do módulo: v2026.12.4 · Atualizado em 01/12/2026
 
 ## Objetivo
 Gerar demanda previsível de agências de viagens para a Travel Tec (sites, sistemas e marketing digital),
@@ -11,7 +11,7 @@ Hoje: o ChatGPT é o canal que mais converte; no Google a Travel Tec só aparece
 | # | Etapa | Status |
 |---|---|---|
 | 1 | Google Ads (pesquisa) — "site para agência de viagens" | **No ar desde 01/12/2026 (R$ 15/dia, 30 dias)** |
-| 2 | Instagram (Meta Ads) — marca e público + públicos de remarketing | Não iniciada |
+| 2 | Instagram (Meta Ads) — marca e público + públicos de remarketing | **Proposta pronta (01/12), aguardando aprovação** — `meta-ads/etapa2-instagram.md` |
 | 3 | Duas iscas de diagnóstico gratuito (IAs/ChatGPT e Google Maps): piloto → páginas → fluxo 48 h | Não iniciada |
 | 4 | Relatório de evolução toda sexta às 8h (Artifact) + tarefa recorrente | Não iniciada |
 
@@ -50,3 +50,8 @@ Resumo (01/12/2026):
 - Ativada em 01/12/2026. Revisar termos de pesquisa a cada 3 dias na 1ª semana (negativar o que não for dono/agente de agência de viagens).
 - Fim do teste: ~31/12/2026 → decidir manter, ajustar ou parar.
 - Etapa 2 (Instagram/Meta Ads) só após aprovação do Daniel.
+
+## Etapa 2 — Instagram (resumo, 01/12/2026)
+- Conta CA - Travel Tec 5939286069506504, Instagram @traveltec_, pixel 1665730427173847.
+- Proposta: Alcance, R$ 10/dia × 30 dias, Brasil 25–60, interesses de turismo/agência de viagens; 3 criativos (Especialista, Pergunta, Vídeo); 5 públicos de remarketing.
+- Pendências do GTM: generate_lead/Meta Lead no "Click to Chat" em rascunho (workspace 198), aguardando teste.
