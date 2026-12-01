@@ -11,7 +11,7 @@ Hoje: o ChatGPT é o canal que mais converte; no Google a Travel Tec só aparece
 | # | Etapa | Status |
 |---|---|---|
 | 1 | Google Ads (pesquisa) — "site para agência de viagens" | **No ar desde 01/12/2026 (R$ 15/dia, 30 dias)** |
-| 2 | Instagram (Meta Ads) — marca e público + públicos de remarketing | **Proposta pronta (01/12), aguardando aprovação** — `meta-ads/etapa2-instagram.md` |
+| 2 | Instagram (Meta Ads) — marca e público + públicos de remarketing | **Montada em rascunho (01/12), aguardando OK para publicar. Proposta pronta (01/12), aguardando aprovação** — `meta-ads/etapa2-instagram.md` |
 | 3 | Duas iscas de diagnóstico gratuito (IAs/ChatGPT e Google Maps): piloto → páginas → fluxo 48 h | Não iniciada |
 | 4 | Relatório de evolução toda sexta às 8h (Artifact) + tarefa recorrente | Não iniciada |
 
@@ -55,3 +55,6 @@ Resumo (01/12/2026):
 - Conta CA - Travel Tec 5939286069506504, Instagram @traveltec_, pixel 1665730427173847.
 - Proposta: Alcance, R$ 10/dia × 30 dias, Brasil 25–60, interesses de turismo/agência de viagens; 3 criativos (Especialista, Pergunta, Vídeo); 5 públicos de remarketing.
 - Pendências do GTM: generate_lead/Meta Lead no "Click to Chat" em rascunho (workspace 198), aguardando teste.
+
+## Etapa 2 — montada (01/12/2026, rascunho, R$ 0 gasto)
+Campanha 120253921854120127 (R$ 10/dia, até 31/12), 3 anúncios, 4 públicos de remarketing; campanha antiga de engajamento pausada. Detalhes em `meta-ads/etapa2-instagram.md`. Próximo: OK do Daniel para publicar.

@@ -46,5 +46,15 @@ Métrica principal: alcance e frequência no público certo; secundária: visita
 4. Instagram @traveltec_ — engajou nos últimos 365 dias.
 5. Vídeo — assistiu 50% do criativo 3 (após a campanha rodar).
 
+## O que foi criado (01/12/2026) — tudo em RASCUNHO, nada publicado
+Conta CA - Travel Tec 5939286069506504.
+- Campanha antiga "Nova campanha de Engajamento" (120250444938230127): PAUSADA (OK do Daniel).
+- Públicos: Visitantes site 180d 120253921820780127 · Página sites-para-agencias 90d 120253921820960127 · EXCL Leads 180d 120253921821130127 · Engajamento IG 365d 120253921821410127. (Vídeo 50%: criar depois que rodar.)
+- Campanha 120253921854120127 "[BRASIL] - [MARCA TRAVEL TEC] - Alcance Instagram - Teste 30 dias": Reconhecimento, CBO R$ 10/dia.
+- Conjunto 120253921856770127: Alcance, frequência máx. 2 a cada 7 dias, Brasil, 25-60 (Advantage+ público como sugestão), exclui Leads 180d e Clientes Ativos; IG feed/stories/reels + FB feed; termina 31/12/2026.
+- Anúncios: 120253921904670127 Especialista · 120253921906620127 Pergunta · 120253921907890127 Vídeo. UTMs utm_source=instagram&utm_medium=paid_social&utm_campaign=marca-travel-tec&utm_content=<criativo>.
+- Artes no Canva: DAHcf1ze8iA (Especialista) e DAHcfxt5uxU (Pergunta), 1080x1440. Vídeo: o 16x9 do site (o upload do recorte 4:5/9:16 foi bloqueado pela rede).
+- Atenção: o vídeo mostra "156+ agências" e "28 anos" (diferente de 30 anos / 160+).
+
 ## Próximo passo
-Daniel aprovar (ou ajustar) orçamento, público e os 3 textos → produzir as artes (Canva) → criar campanha PAUSADA + públicos → mostrar antes de ativar.
+Daniel aprovar → publicar o rascunho (ativa a R$ 10/dia).

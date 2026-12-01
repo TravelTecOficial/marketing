@@ -1,5 +1,10 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.5 — 01/12/2026
+- Etapa 2 montada em RASCUNHO no Meta (nada publicado): campanha de marca 120253921854120127 (Alcance, R$ 10/dia, freq. 2/7d, até 31/12), 3 anúncios (Especialista, Pergunta, Vídeo).
+- 4 públicos de remarketing criados; campanha antiga "Nova campanha de Engajamento" pausada (OK do Daniel).
+- 2 artes no Canva (DAHcf1ze8iA, DAHcfxt5uxU).
+
 ## v2026.12.4 — 01/12/2026
 - Etapa 2 (Instagram/Meta Ads, marca): proposta em `meta-ads/etapa2-instagram.md` (R$ 10/dia × 30 dias, público, 3 criativos, 5 públicos de remarketing). Nada criado.
 - GTM (rascunho, workspace 198): acionador "Click to Chat" ligado ao generate_lead (GA4), lead_dados (Server) e Lead (Meta); aguardando teste no preview para publicar.
