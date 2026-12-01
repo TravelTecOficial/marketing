@@ -40,7 +40,7 @@ Resumo (01/12/2026):
 - 40 negativas na campanha; 1 RSA (15 títulos, 4 descrições) com UTM google/cpc/sites-agencias.
 - Conversões Ads: Lead – Formulário (Sites) 7925210288; Lead – WhatsApp (Sites) 7925223003.
 - GTM workspace 194 (não publicado): tag 372 formulário (gatilhos 357 + 359) e tag 376 WhatsApp (gatilho 358).
-- Ajustar na interface do Ads: idioma português e local "Presença" (hoje "presença ou interesse").
+- Idioma português e local "Presença" (só pessoas no Brasil) aplicados via API em 01/12/2026.
 
 ## Decisões (cont.)
 - 01/12/2026: orçamento R$ 15/dia por 30 dias (Daniel).
