@@ -45,3 +45,11 @@ Data: 02/12/2026. Página no ar: https://traveltec.com.br/diagnostico-ia-agencia
 - Reconhece a agência de viagens pelo nome (com e sem espaços), nome fantasia da Receita, domínio do site e telefone.
 - Testes reais (Gramado): Fragatur → citada pelo ChatGPT, no Google Maps, site e telefone ok. Gramado Receptivo → não citada, fora do Google/Maps, sem site. CNPJ inválido → bloqueado. Repetido → devolve o anterior. Custo total dos testes < US$ 0,03.
 - Pendências: validação do CADASTUR (tabela dos dados abertos); se a BrasilAPI cair, hoje o CNPJ fica bloqueado.
+
+## Etapa 2 — FEITA (02/12/2026)
+- Fluxo n8n `Pu2tOwQX7V9wdaSr` PUBLICADO (webhook `https://exec.traveltec.com.br/webhook/diagnostico-ia`, só aceita chamadas de traveltec.com.br).
+- Página 13791: widget HTML `a9d1a99` logo abaixo do formulário (código em `iscas/app-diagnostico-ia-pagina.html`). Depois do envio do formulário (que continua indo ao CRM e ao e-mail do SAC), mostra a tela de espera e o resultado na hora. Se o app falhar, avisa que o diagnóstico vai por e-mail (SAC faz manual).
+- Evento GTM no dataLayer: `diagnostico_ia_resultado` (status ok/repetido/bloqueado/pendente/erro). Não está ligado a nenhuma conversão.
+- Teste de ponta a ponta na página (Fragatur, modo teste) OK: 02/12/2026.
+- Depois de editar a página pela API, limpar o cache do Elementor (ferramenta `elementor-clear-cache` do MCP), senão a página mostra a versão antiga.
+- Próximo: etapa 3 (e-mail do relatório para a agência de viagens + dados completos no CRM).

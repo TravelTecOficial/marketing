@@ -1,0 +1,82 @@
+<div id="tt-diag-app" style="display:none"></div>
+<style>
+#tt-diag-app{margin-top:24px;font-family:inherit;color:#1d2433}
+#tt-diag-app .tt-card{background:#fff;border:1px solid #e3e7ef;border-radius:14px;padding:22px;box-shadow:0 6px 24px rgba(20,30,60,.06)}
+#tt-diag-app .tt-load{text-align:center;padding:30px 18px}
+#tt-diag-app .tt-spin{width:42px;height:42px;border:4px solid #e3e7ef;border-top-color:#1b6ef3;border-radius:50%;margin:0 auto 14px;animation:ttspin 1s linear infinite}
+@keyframes ttspin{to{transform:rotate(360deg)}}
+#tt-diag-app .tt-step{font-size:15px;color:#5a6478;margin-top:6px}
+#tt-diag-app h3{font-size:22px;line-height:1.3;margin:0 0 10px}
+#tt-diag-app h4{font-size:16px;margin:18px 0 8px}
+#tt-diag-app .tt-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:10px}
+#tt-diag-app .tt-bad{background:#fde8e8;color:#b42318}
+#tt-diag-app .tt-good{background:#e6f6ec;color:#127a3c}
+#tt-diag-app .tt-q{font-size:14px;color:#5a6478;margin:0 0 6px}
+#tt-diag-app blockquote{margin:0;padding:12px 14px;background:#f5f7fb;border-left:4px solid #1b6ef3;border-radius:8px;font-size:14px;white-space:pre-line;max-height:220px;overflow:auto}
+#tt-diag-app ul{margin:0;padding-left:20px}
+#tt-diag-app .tt-p{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid #eef1f6}
+#tt-diag-app .tt-i{flex:0 0 26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff}
+#tt-diag-app .tt-ok{background:#127a3c}#tt-diag-app .tt-no{background:#b42318}#tt-diag-app .tt-na{background:#8a93a6}
+#tt-diag-app .tt-cta{display:inline-block;margin-top:16px;background:#1b6ef3;color:#fff!important;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:10px}
+#tt-diag-app .tt-small{font-size:13px;color:#5a6478;margin-top:10px}
+</style>
+<script>
+(function(){
+  var URL_APP='https://exec.traveltec.com.br/webhook/diagnostico-ia';
+  var WHATS='https://wa.me/5511912350808?text='+encodeURIComponent('Olá! Fiz o diagnóstico de IA da minha agência de viagens e quero melhorar o resultado.');
+  var dados=null;
+  function esc(t){return String(t==null?'':t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function box(){return document.getElementById('tt-diag-app');}
+  function ev(s){try{(window.dataLayer=window.dataLayer||[]).push({event:'diagnostico_ia_resultado',diagnostico_status:s});}catch(e){}}
+  function val(f,id){var el=f.querySelector('[name="form_fields['+id+']"]');return el?el.value:'';}
+  function nossoForm(f){return f&&f.closest&&f.closest('#diagnostico');}
+  document.addEventListener('submit',function(e){
+    var f=e.target; if(!nossoForm(f)) return;
+    dados={nome:val(f,'nome'),agencia:val(f,'nomeAgencia'),documento:val(f,'cadastur_cnpj'),cidade:val(f,'cidade'),site:val(f,'site'),telefone:val(f,'telefone'),email:val(f,'email'),origem:location.href};
+  },true);
+  function carregando(){
+    var b=box(); b.style.display='block';
+    b.innerHTML='<div class="tt-card tt-load"><div class="tt-spin"></div><h3>Gerando o diagnóstico da sua agência de viagens</h3><div class="tt-step" id="tt-step">Perguntando ao ChatGPT…</div><div class="tt-small">Leva até 1 minuto. Não feche esta página.</div></div>';
+    var passos=['Perguntando ao ChatGPT…','Buscando no Google e no Google Maps…','Lendo o seu site…','Montando o diagnóstico…'],i=0;
+    var t=setInterval(function(){i=Math.min(i+1,passos.length-1);var s=document.getElementById('tt-step');if(s)s.textContent=passos[i];else clearInterval(t);},12000);
+    b.scrollIntoView({behavior:'smooth',block:'start'});
+    return t;
+  }
+  function msg(titulo,texto){
+    box().innerHTML='<div class="tt-card"><h3>'+esc(titulo)+'</h3><p>'+esc(texto)+'</p><a class="tt-cta" href="'+WHATS+'" target="_blank" rel="noopener">Falar com a Travel Tec</a></div>';
+  }
+  function resultado(r,aviso){
+    var h='<div class="tt-card">';
+    if(aviso) h+='<p class="tt-small">'+esc(aviso)+'</p>';
+    h+=r.citado_chatgpt?'<span class="tt-tag tt-good">O ChatGPT cita a sua agência de viagens</span>':'<span class="tt-tag tt-bad">O ChatGPT não cita a sua agência de viagens</span>';
+    h+='<h3>'+esc(r.agencia)+' · '+esc(r.cidade)+'</h3>';
+    h+='<p class="tt-q">Perguntamos ao ChatGPT: <strong>"'+esc(r.pergunta)+'"</strong></p>';
+    if(r.indicadas&&r.indicadas.length){h+='<h4>'+(r.citado_chatgpt?'Quem também aparece na resposta':'Quem o ChatGPT indicou no lugar da sua agência de viagens')+'</h4><ul>';r.indicadas.forEach(function(x){h+='<li>'+esc(x)+'</li>';});h+='</ul>';}
+    if(r.resposta_chatgpt) h+='<h4>Trecho da resposta do ChatGPT</h4><blockquote>'+esc(r.resposta_chatgpt)+'…</blockquote>';
+    h+='<h4>Os 3 pontos que a IA usa para indicar uma agência de viagens</h4>';
+    (r.pontos||[]).forEach(function(p){var c=p.ok===true?'tt-ok':(p.ok===false?'tt-no':'tt-na'),s=p.ok===true?'✓':(p.ok===false?'✗':'–');h+='<div class="tt-p"><span class="tt-i '+c+'">'+s+'</span><div><strong>'+esc(p.ponto)+'</strong><br>'+esc(p.detalhe)+'</div></div>';});
+    h+='<p style="margin-top:16px">A Travel Tec ajuda a sua agência de viagens a corrigir cada ponto e a ser lembrada pelas IAs.</p>';
+    h+='<a class="tt-cta" href="'+WHATS+'" target="_blank" rel="noopener">Quero melhorar meu resultado</a>';
+    h+='<p class="tt-small">Resultado de '+esc(new Date(r.data).toLocaleDateString('pt-BR'))+'.</p></div>';
+    box().innerHTML=h;
+  }
+  function rodar(){
+    if(!dados) return;
+    var d=dados; dados=null; var t=carregando();
+    var ctl=window.AbortController?new AbortController():null; var to=setTimeout(function(){if(ctl)ctl.abort();},150000);
+    fetch(URL_APP,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d),signal:ctl?ctl.signal:undefined})
+      .then(function(r){return r.json();})
+      .then(function(j){clearInterval(t);clearTimeout(to);ev(j.status||'erro');
+        if((j.status==='ok'||j.status==='repetido')&&j.resultado) resultado(j.resultado,j.status==='repetido'?j.mensagem:'');
+        else if(j.status==='pendente') msg('Recebemos os seus dados',j.mensagem);
+        else msg('Não foi possível gerar o diagnóstico',j.mensagem||'Tente de novo em instantes.');
+      })
+      .catch(function(){clearInterval(t);clearTimeout(to);ev('erro');msg('Recebemos os seus dados','Não conseguimos gerar o diagnóstico agora. Vamos preparar e enviar no seu e-mail.');});
+  }
+  function ligar(){
+    if(window.jQuery){window.jQuery(document).on('submit_success',function(e){if(nossoForm(e.target))rodar();});}
+    else setTimeout(ligar,300);
+  }
+  ligar();
+})();
+</script>

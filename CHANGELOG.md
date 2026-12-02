@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.18 — 02/12/2026
+- App do diagnóstico de IA, etapa 2 (aprovada pelo Daniel): fluxo n8n publicado e ligado na página 13791. Depois do formulário, a página mostra a tela de espera e o resultado na hora (ChatGPT, quem aparece no lugar, os 3 pontos). Testado de ponta a ponta. Código em `iscas/app-diagnostico-ia-pagina.html`.
+
 ## v2026.12.17 — 02/12/2026
 - App do diagnóstico de IA, etapa 1: fluxo no n8n criado e testado (não publicado), id `Pu2tOwQX7V9wdaSr`. Valida CNPJ ativo (BrasilAPI), 1 diagnóstico por agência de viagens, pergunta ao ChatGPT e ao Google pelo DataForSEO e lê o site. Testado com 2 agências de viagens reais de Gramado. Detalhes em `iscas/app-diagnostico-ia-plano.md`.
 
