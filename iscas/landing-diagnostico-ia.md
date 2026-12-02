@@ -1,7 +1,7 @@
 # Landing — Diagnóstico grátis de IA (proposta de estrutura e texto)
 
-Status: **proposta para aprovação do Daniel (02/12/2026).** Nada montado no site.
-URL sugerida: `/diagnostico-ia-agencia-de-viagens/` (rascunho, sem publicar).
+Status: **estrutura, texto e URL aprovados pelo Daniel (02/12/2026).** Montagem em rascunho (sem publicar).
+URL aprovada: `/diagnostico-ia-agencia-de-viagens/`.
 
 ---
 
@@ -23,7 +23,7 @@ URL sugerida: `/diagnostico-ia-agencia-de-viagens/` (rascunho, sem publicar).
 2. **Ser citado fora dele** — Google Maps, avaliações de clientes, notícias e sites de turismo.
 3. **Os mesmos dados em todos os canais** — nome, endereço e telefone, sem contradição.
 
-## 5. O que o diagnóstico mostra *(depende do app; confirmar)*
+## 5. O que o diagnóstico mostra *(fica mesmo antes do app; aprovado)*
 - A resposta real do ChatGPT para "agência de viagens em [sua cidade]".
 - Se a sua agência de viagens é citada e quem aparece no lugar.
 - O que falta, nos 3 pontos acima.
