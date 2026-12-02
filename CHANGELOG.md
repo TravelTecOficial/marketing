@@ -1,5 +1,11 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.12 — 02/12/2026
+- Reels 02 (motion graphic "Seu cliente não compra viagem em portal", venda de site para agência de viagens) montado no Reels Studio (`Documents/Motion/site01`) e APROVADO pelo Daniel. Render: `Motion/site01/render/site01_reels.mp4` (42 s); cópia em `Motion-graphics/Site-agencia/site01_reels.mp4` (fora do git).
+- Cena final do convite com a grade dos 23 logos de clientes (cartões em `Motion/site01/card*.png`, gerados por `reels-studio/ferramentas/cards_logos.py`). Sem afirmar número de sites (decisão do Daniel: são centenas).
+- Prints, logos e roteiro salvos em `Motion-graphics/Site-agencia/`. Narração e status em `instagram/organico/reels-02-site-narracao.md`.
+- Ainda não publicado no Instagram.
+
 ## v2026.12.11 — 02/12/2026
 - Reels 01 (motion graphic "O que o ChatGPT fala da sua agência de viagens?") montado no Reels Studio (`Documents/Motion/chatgpt01`, Remotion) e APROVADO pelo Daniel. Render: `Motion/chatgpt01/render/chatgpt01_reels.mp4` (31 s); cópia em `Motion-graphics/Chatgpt-video1/`.
 - Logo Travel Tec recriado em alta (4000 px, fundo transparente): `Motion-graphics/Chatgpt-video1/logo-traveltec-color.png` e `-white.png`.

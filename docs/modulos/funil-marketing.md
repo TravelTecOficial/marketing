@@ -67,6 +67,6 @@ Daniel rejeitou os apelos de marca ("conversa fiada, sem solução"). Novo desen
 - Regra: diante de crítica, ouvir e perguntar antes de propor.
 
 ## Etapa 2 — novo plano (01/12/2026, uma etapa por vez, com aprovação)
-1. Criativos orgânicos (Reels e carrosséis) no @traveltec_, sem verba, para testar interesse. **Em andamento:** narração do Reels 01 aprovada (`instagram/organico/reels-01-chatgpt-narracao.md`); próximo: lista de imagens/vídeos/música.
+1. Criativos orgânicos (Reels e carrosséis) no @traveltec_, sem verba, para testar interesse. **Em andamento:** Reels 01 (ChatGPT) e Reels 02 (site para agência de viagens) aprovados, ainda não publicados (`instagram/organico/`). Próximo: legendas e publicação com OK do Daniel.
 2. Landing page completa. 3. App de diagnóstico na landing (`iscas/diagnostico-ia.md`). 4. Anúncios para a landing.
 Rascunho do Meta 120253921854120127 segue sem publicar.
