@@ -1,6 +1,6 @@
 # Landing — Diagnóstico grátis de IA
 
-Status: **estrutura, texto e URL aprovados pelo Daniel (02/12/2026).** **Rascunho montado em 02/12/2026: página 13791** (não publicada). Prévia: https://traveltec.com.br/?page_id=13791&preview=true
+Status: **estrutura, texto e URL aprovados pelo Daniel (02/12/2026).** **No ar desde 02/12/2026: página 13791.** Prévia: https://traveltec.com.br/?page_id=13791&preview=true
 URL aprovada: `/diagnostico-ia-agencia-de-viagens/`.
 
 ---
@@ -34,7 +34,7 @@ URL aprovada: `/diagnostico-ia-agencia-de-viagens/`.
 **Campos:** Nome · Agência de viagens · CADASTUR ou CNPJ · Cidade · Site · WhatsApp · E-mail
 **Aviso:** Exclusivo para agências de viagens com CNPJ ativo ou CADASTUR. Uma pesquisa por agência de viagens.
 **Botão:** Gerar meu diagnóstico grátis
-*Nesta etapa o formulário fica só visual; a validação, o diagnóstico e o envio ao CRM (n8n) entram com o app.*
+*Hoje o formulário envia ao CRM (n8n, form "Diagnóstico Travel Tec") e por e-mail ao SAC; validação e diagnóstico automático entram com o app.*
 
 ## 7. Quem faz
 **Título:** Travel Tec

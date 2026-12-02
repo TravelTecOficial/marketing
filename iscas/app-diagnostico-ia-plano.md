@@ -1,0 +1,38 @@
+# App do diagnóstico de IA — plano (proposta, aguardando OK do Daniel)
+
+Data: 02/12/2026. Página no ar: https://traveltec.com.br/diagnostico-ia-agencia-de-viagens/ (página 13791).
+
+## Como funciona (arquitetura)
+1. **Página (WordPress):** o formulário atual manda os dados para um fluxo novo no **n8n** e mostra uma tela "gerando seu diagnóstico" (cerca de 30 a 60 s).
+2. **n8n — validação:**
+   - CNPJ: BrasilAPI (Receita), precisa estar **ativo** (sem filtro de CNAE).
+   - CADASTUR: tabela no n8n carregada do arquivo trimestral de dados.turismo.gov.br.
+   - Sem CNPJ ativo ou CADASTUR → bloqueia, sem consulta paga.
+   - **1 pesquisa por agência de viagens:** guarda CNPJ/CADASTUR numa tabela do n8n; se já fez, mostra o resultado anterior.
+3. **n8n — consultas no DataForSEO:**
+   - ChatGPT: "Qual agência de viagens você indica em [cidade]?" (resposta real, com as agências citadas).
+   - Google: busca "agência de viagens em [cidade]" (top 10 e Google Maps).
+   - Site da agência de viagens: lê a página inicial (tem nome, cidade, o que vende?).
+4. **Resultado:** volta para a página na hora e vai por e-mail para a agência de viagens; lead vai ao CRM (mesmo webhook das outras páginas) com a nota do diagnóstico.
+
+## O que o relatório mostra
+- A resposta real do ChatGPT e se a agência de viagens foi citada (e quem aparece no lugar).
+- Nos 3 pontos da página:
+  1. Site próprio e claro: tem site? diz nome, cidade e o que vende?
+  2. Citada fora dele: aparece no Google e no Google Maps da cidade?
+  3. Dados iguais: nome e telefone do site batem com os do Google Maps?
+- O que falta em cada ponto, e o convite para falar com a Travel Tec.
+
+## Custo por diagnóstico (DataForSEO, preços de 02/12/2026)
+- ChatGPT (LLM Scraper, live): US$ 0,004
+- Google (busca + Maps, live): cerca de US$ 0,004
+- Leitura do site: cerca de US$ 0,001
+- **Total: menos de US$ 0,01 por diagnóstico (≈ R$ 0,05).** Consultas bloqueadas não custam nada.
+
+## Etapas (uma por vez, com OK)
+1. Fluxo no n8n com validação + consultas, testado com 2 ou 3 agências de viagens reais (custo < R$ 1).
+2. Ligar na página (tela de espera + resultado).
+3. E-mail do relatório + CRM.
+
+## A confirmar com o Daniel
+- Por qual conta sai o e-mail do relatório (o mesmo SMTP do site?).

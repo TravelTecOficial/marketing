@@ -1,5 +1,10 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.16 — 02/12/2026
+- Landing do diagnóstico de IA PUBLICADA (aprovação do Daniel): https://traveltec.com.br/diagnostico-ia-agencia-de-viagens/ (página 13791).
+- Formulário ligado como o das outras páginas: nome "Diagnóstico Travel Tec" (envia ao n8n/CRM pelo snippet WPCode 13403) + e-mail com todos os campos para o SAC. Até o app existir, o diagnóstico é enviado manualmente.
+- Plano do app: `iscas/app-diagnostico-ia-plano.md` (aguardando OK).
+
 ## v2026.12.15 — 02/12/2026
 - Landing do diagnóstico grátis de IA montada como RASCUNHO (não publicada): página 13791, slug `/diagnostico-ia-agencia-de-viagens/`, com o texto aprovado pelo Daniel (`iscas/landing-diagnostico-ia.md`). Widgets V3 clonados do estilo da landing de sites (8340), gravados pela API do WordPress.
 - Formulário só visual (sem e-mail, sem redirecionamento, sem n8n/CRM); o app entra na próxima etapa.
