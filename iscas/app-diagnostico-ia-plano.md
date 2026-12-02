@@ -1,4 +1,4 @@
-# App do diagnóstico de IA — plano (proposta, aguardando OK do Daniel)
+# App do diagnóstico de IA — plano (aprovado pelo Daniel em 02/12/2026)
 
 Data: 02/12/2026. Página no ar: https://traveltec.com.br/diagnostico-ia-agencia-de-viagens/ (página 13791).
 
@@ -34,5 +34,14 @@ Data: 02/12/2026. Página no ar: https://traveltec.com.br/diagnostico-ia-agencia
 2. Ligar na página (tela de espera + resultado).
 3. E-mail do relatório + CRM.
 
-## A confirmar com o Daniel
-- Por qual conta sai o e-mail do relatório (o mesmo SMTP do site?).
+## Decidido
+- E-mail do relatório sai pelo mesmo SMTP do site (Daniel, 02/12/2026).
+
+## Etapa 1 — FEITA (02/12/2026)
+- Fluxo n8n "[TRAVELTEC] Diagnóstico de IA — app (DataForSEO)", id `Pu2tOwQX7V9wdaSr` (NÃO publicado). Webhook POST `/webhook/diagnostico-ia` (exec.traveltec.com.br).
+- Entrada: nome, agencia (ou nomeAgencia), documento (ou cadastur_cnpj), cidade, site, telefone/whatsapp, email. `teste: true` (ou um rótulo) grava com chave `teste-...` para não bloquear a agência de viagens real.
+- Respostas: `ok` (resultado), `repetido` (resultado guardado), `bloqueado` (CNPJ não ativo ou dados faltando), `pendente` (CADASTUR, validação ainda não feita).
+- Tabela `diagnostico_ia_agencias` (id `6WsEaCLir8xkS6PF`): 1 diagnóstico por documento. Se o ChatGPT ou o Google falhar, não grava (a agência de viagens pode tentar de novo).
+- Reconhece a agência de viagens pelo nome (com e sem espaços), nome fantasia da Receita, domínio do site e telefone.
+- Testes reais (Gramado): Fragatur → citada pelo ChatGPT, no Google Maps, site e telefone ok. Gramado Receptivo → não citada, fora do Google/Maps, sem site. CNPJ inválido → bloqueado. Repetido → devolve o anterior. Custo total dos testes < US$ 0,03.
+- Pendências: validação do CADASTUR (tabela dos dados abertos); se a BrasilAPI cair, hoje o CNPJ fica bloqueado.

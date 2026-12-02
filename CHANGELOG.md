@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.17 — 02/12/2026
+- App do diagnóstico de IA, etapa 1: fluxo no n8n criado e testado (não publicado), id `Pu2tOwQX7V9wdaSr`. Valida CNPJ ativo (BrasilAPI), 1 diagnóstico por agência de viagens, pergunta ao ChatGPT e ao Google pelo DataForSEO e lê o site. Testado com 2 agências de viagens reais de Gramado. Detalhes em `iscas/app-diagnostico-ia-plano.md`.
+
 ## v2026.12.16 — 02/12/2026
 - Landing do diagnóstico de IA PUBLICADA (aprovação do Daniel): https://traveltec.com.br/diagnostico-ia-agencia-de-viagens/ (página 13791).
 - Formulário ligado como o das outras páginas: nome "Diagnóstico Travel Tec" (envia ao n8n/CRM pelo snippet WPCode 13403) + e-mail com todos os campos para o SAC. Até o app existir, o diagnóstico é enviado manualmente.
