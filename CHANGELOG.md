@@ -1,5 +1,10 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.14 — 02/12/2026
+- Reels 04 (motion graphic do Agente SDR da Travel Tec para agências de viagens) montado no Reels Studio (`Documents/Motion/sdr01`) e APROVADO pelo Daniel. Render: `Motion/sdr01/render/sdr01_reels.mp4` (45 s); cópia em `Motion-graphics/AgenteSDR/sdr01_reels.mp4` (fora do git).
+- Conversa do agente simulada (chat + cartão de lead qualificado); prints do painel não usados (dados de teste). Vídeos do Daniel em `AgenteSDR/videos`. Música provisória: a mesma dos outros Reels.
+- Narração e status em `instagram/organico/reels-04-agente-sdr-narracao.md`. Ainda não publicado.
+
 ## v2026.12.13 — 02/12/2026
 - Reels 03 (motion graphic do Social Media da Travel Tec para agências de viagens) montado no Reels Studio (`Documents/Motion/social01`) e APROVADO pelo Daniel. Render: `Motion/social01/render/social01_reels.mp4` (44 s); cópia em `Motion-graphics/Social/social01_reels.mp4` (fora do git).
 - Antes/depois com o flyer "Elas Viajam Peru" da operadora e o carrossel de 8 slides feito pela Travel Tec; vídeo do carrossel em `Motion-graphics/Social/carrossel-peru.mp4` (fora do git).
