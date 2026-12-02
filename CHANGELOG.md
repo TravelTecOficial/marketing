@@ -1,5 +1,10 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.15 — 02/12/2026
+- Landing do diagnóstico grátis de IA montada como RASCUNHO (não publicada): página 13791, slug `/diagnostico-ia-agencia-de-viagens/`, com o texto aprovado pelo Daniel (`iscas/landing-diagnostico-ia.md`). Widgets V3 clonados do estilo da landing de sites (8340), gravados pela API do WordPress.
+- Formulário só visual (sem e-mail, sem redirecionamento, sem n8n/CRM); o app entra na próxima etapa.
+- Cloudflare (autorizado pelo Daniel): regra "Bloqueio" agora ignora `/wp-json/mcp/` e `/wp-json/wp/v2/` com cabeçalho de autenticação, para editar o site a partir da nuvem.
+
 ## v2026.12.14 — 02/12/2026
 - Reels 04 (motion graphic do Agente SDR da Travel Tec para agências de viagens) montado no Reels Studio (`Documents/Motion/sdr01`) e APROVADO pelo Daniel. Render: `Motion/sdr01/render/sdr01_reels.mp4` (45 s); cópia em `Motion-graphics/AgenteSDR/sdr01_reels.mp4` (fora do git).
 - Conversa do agente simulada (chat + cartão de lead qualificado); prints do painel não usados (dados de teste). Vídeos do Daniel em `AgenteSDR/videos`. Música provisória: a mesma dos outros Reels.

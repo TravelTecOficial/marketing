@@ -1,6 +1,6 @@
 # Módulo: Funil de marketing da Travel Tec
 
-Versão do módulo: v2026.12.4 · Atualizado em 01/12/2026
+Versão do módulo: v2026.12.15 · Atualizado em 02/12/2026
 
 ## Objetivo
 Gerar demanda previsível de agências de viagens para a Travel Tec (sites, sistemas e marketing digital),
@@ -70,3 +70,6 @@ Daniel rejeitou os apelos de marca ("conversa fiada, sem solução"). Novo desen
 1. Criativos orgânicos (Reels e carrosséis) no @traveltec_, sem verba, para testar interesse. **Em andamento:** Reels 01 (ChatGPT), Reels 02 (site para agência de viagens) Reels 03 (Social Media) e Reels 04 (Agente SDR) aprovados, ainda não publicados (`instagram/organico/`). Próximo: legendas e publicação com OK do Daniel.
 2. Landing page completa. 3. App de diagnóstico na landing (`iscas/diagnostico-ia.md`). 4. Anúncios para a landing.
 Rascunho do Meta 120253921854120127 segue sem publicar.
+
+## Etapa 2 — landing do diagnóstico (02/12/2026)
+Estrutura e texto aprovados; rascunho montado na página 13791 (`/diagnostico-ia-agencia-de-viagens/`), sem publicar, formulário só visual. Aguardando revisão do Daniel. Próximo: app do diagnóstico (`iscas/diagnostico-ia.md`).

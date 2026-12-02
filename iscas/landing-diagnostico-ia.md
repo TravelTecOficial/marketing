@@ -1,6 +1,6 @@
-# Landing — Diagnóstico grátis de IA (proposta de estrutura e texto)
+# Landing — Diagnóstico grátis de IA
 
-Status: **estrutura, texto e URL aprovados pelo Daniel (02/12/2026).** Montagem em rascunho (sem publicar).
+Status: **estrutura, texto e URL aprovados pelo Daniel (02/12/2026).** **Rascunho montado em 02/12/2026: página 13791** (não publicada). Prévia: https://traveltec.com.br/?page_id=13791&preview=true
 URL aprovada: `/diagnostico-ia-agencia-de-viagens/`.
 
 ---

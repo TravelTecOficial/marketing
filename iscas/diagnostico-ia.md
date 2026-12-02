@@ -41,5 +41,8 @@ Nome, agência de viagens, CADASTUR **ou** CNPJ, cidade, site, WhatsApp, e-mail.
   - A confirmar: se o arquivo traz a situação (ativo ou vencido).
 - **Não encontrado:** bloqueado, não gera diagnóstico. Sem CNPJ ou CADASTUR válido não é cliente; não vendemos para pessoa física (decisão do Daniel, 01/12/2026).
 
+## Landing
+Rascunho montado em 02/12/2026 (página 13791, sem publicar). Texto e estrutura: `iscas/landing-diagnostico-ia.md`. Formulário só visual até o app.
+
 ## Pendências (Daniel)
 - OK para começar a construir.
