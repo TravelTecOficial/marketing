@@ -53,3 +53,11 @@ Data: 02/12/2026. Página no ar: https://traveltec.com.br/diagnostico-ia-agencia
 - Teste de ponta a ponta na página (Fragatur, modo teste) OK: 02/12/2026.
 - Depois de editar a página pela API, limpar o cache do Elementor (ferramenta `elementor-clear-cache` do MCP), senão a página mostra a versão antiga.
 - Próximo: etapa 3 (e-mail do relatório para a agência de viagens + dados completos no CRM).
+
+## Etapa 3 — FEITA (02/12/2026)
+- E-mail do relatório para a agência de viagens pelo SMTP do site: snippet WPCode **13793** ("Travel Tec - Diagnóstico de IA: e-mail do relatório (n8n)") cria a rota `POST /wp-json/wp/v2/tt-diagnostico-email` (só usuário com `edit_pages`; o n8n usa a credencial "WordPress - Travel Tec"). Está em `/wp-json/wp/v2/` para passar pela exceção do Cloudflare. Daniel aprovou o e-mail ("ficou PERFEITO").
+- Só envia na 1ª vez e se o ChatGPT e o Google responderam. Em modo teste, o e-mail vai para o e-mail de atendimento da Travel Tec no CRM.
+- CRM: o fluxo acha o lead da Travel Tec no Cliente Ideal (e-mail ou telefone) e acrescenta o diagnóstico no campo `conversao` (CNPJ, razão social, cidade, site, se o ChatGPT cita, quem indicou e os 3 pontos). Modo teste pula o CRM, a não ser com `teste_crm: true`.
+- Google com falha frequente no DataForSEO (erro 40101): o fluxo tenta uma 2ª vez.
+- Correção: palavras da cidade não contam como nome da agência de viagens (ex.: "Gramado Receptivo").
+- Teste de CRM feito no lead de teste do Daniel ("Agencia teste"), que ficou com um diagnóstico de teste no campo conversão.

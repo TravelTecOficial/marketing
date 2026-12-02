@@ -1,6 +1,6 @@
 # Módulo: Funil de marketing da Travel Tec
 
-Versão do módulo: v2026.12.18 · Atualizado em 02/12/2026
+Versão do módulo: v2026.12.19 · Atualizado em 02/12/2026
 
 ## Objetivo
 Gerar demanda previsível de agências de viagens para a Travel Tec (sites, sistemas e marketing digital),
@@ -76,3 +76,4 @@ Estrutura e texto aprovados; rascunho montado na página 13791 (`/diagnostico-ia
 - 02/12/2026: página PUBLICADA (v2026.12.16). Formulário envia ao CRM (n8n) e e-mail ao SAC; diagnóstico manual até o app. Plano do app em `iscas/app-diagnostico-ia-plano.md`.
 - 02/12/2026: app, etapa 1 (v2026.12.17): fluxo n8n `Pu2tOwQX7V9wdaSr` criado e testado com 2 agências de viagens reais; não publicado. Próximo: ligar na página.
 - 02/12/2026: app, etapa 2 (v2026.12.18): ligado na página, resultado na hora. Próximo: e-mail do relatório + CRM.
+- 02/12/2026: app, etapa 3 (v2026.12.19): e-mail do relatório (SMTP do site) + diagnóstico no CRM. App completo; falta só a validação do CADASTUR.

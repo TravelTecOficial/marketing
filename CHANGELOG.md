@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.19 — 02/12/2026
+- App do diagnóstico de IA, etapa 3: relatório por e-mail para a agência de viagens pelo SMTP do site (snippet WPCode 13793, rota protegida no WordPress) e diagnóstico completo no lead do CRM. 2ª tentativa no Google quando o DataForSEO falha. Detalhes em `iscas/app-diagnostico-ia-plano.md`.
+
 ## v2026.12.18 — 02/12/2026
 - App do diagnóstico de IA, etapa 2 (aprovada pelo Daniel): fluxo n8n publicado e ligado na página 13791. Depois do formulário, a página mostra a tela de espera e o resultado na hora (ChatGPT, quem aparece no lugar, os 3 pontos). Testado de ponta a ponta. Código em `iscas/app-diagnostico-ia-pagina.html`.
 
