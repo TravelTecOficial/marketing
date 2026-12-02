@@ -1,5 +1,10 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.11 — 02/12/2026
+- Reels 01 (motion graphic "O que o ChatGPT fala da sua agência de viagens?") montado no Reels Studio (`Documents/Motion/chatgpt01`, Remotion) e APROVADO pelo Daniel. Render: `Motion/chatgpt01/render/chatgpt01_reels.mp4` (31 s); cópia em `Motion-graphics/Chatgpt-video1/`.
+- Logo Travel Tec recriado em alta (4000 px, fundo transparente): `Motion-graphics/Chatgpt-video1/logo-traveltec-color.png` e `-white.png`.
+- Ainda não publicado no Instagram.
+
 ## v2026.12.10 — 01/12/2026
 - Reels 01: narração encurtada (versão final do Daniel). A explicação e a solução foram para o conteúdo da landing em `iscas/diagnostico-ia.md`.
 

@@ -1,0 +1,5 @@
+
+# mídias pesadas do motion (ficam só no PC)
+Motion-graphics/**/*.mp4
+Motion-graphics/**/*.mp3
+Motion-graphics/**/*.zip
