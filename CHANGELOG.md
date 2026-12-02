@@ -1,5 +1,9 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.15 — 02/12/2026
+- Meta Ads: campanha única dos Reels `[BRASIL] - [REELS TRAVEL TEC] - Tráfego`, R$ 15/dia na campanha, sem data de término, um grupo por Reels. Grupo 01 (Reels ChatGPT → página do diagnóstico) ATIVADO com OK do Daniel. Doc em `meta-ads/campanha-reels.md`.
+- GA4: público de remarketing `[SITE] [DIAGNOSTICO IA] 540`; site todo via `All Users`.
+
 ## v2026.12.14 — 02/12/2026
 - Reels 04 (motion graphic do Agente SDR da Travel Tec para agências de viagens) montado no Reels Studio (`Documents/Motion/sdr01`) e APROVADO pelo Daniel. Render: `Motion/sdr01/render/sdr01_reels.mp4` (45 s); cópia em `Motion-graphics/AgenteSDR/sdr01_reels.mp4` (fora do git).
 - Conversa do agente simulada (chat + cartão de lead qualificado); prints do painel não usados (dados de teste). Vídeos do Daniel em `AgenteSDR/videos`. Música provisória: a mesma dos outros Reels.

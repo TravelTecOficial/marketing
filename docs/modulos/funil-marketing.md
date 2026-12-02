@@ -70,3 +70,6 @@ Daniel rejeitou os apelos de marca ("conversa fiada, sem solução"). Novo desen
 1. Criativos orgânicos (Reels e carrosséis) no @traveltec_, sem verba, para testar interesse. **Em andamento:** Reels 01 (ChatGPT), Reels 02 (site para agência de viagens) Reels 03 (Social Media) e Reels 04 (Agente SDR) aprovados, ainda não publicados (`instagram/organico/`). Próximo: legendas e publicação com OK do Daniel.
 2. Landing page completa. 3. App de diagnóstico na landing (`iscas/diagnostico-ia.md`). 4. Anúncios para a landing.
 Rascunho do Meta 120253921854120127 segue sem publicar.
+
+## Anúncios Meta dos Reels (02/12/2026)
+Campanha única `[BRASIL] - [REELS TRAVEL TEC] - Tráfego` (120253942133480127), R$ 15/dia, sem término, um grupo por Reels. Grupo 01 (ChatGPT → diagnóstico) ATIVO. Grupos 02-04 entram um por dia, após revisar a página. Remarketing GA4: `[SITE] [DIAGNOSTICO IA] 540` + `All Users`. Detalhes em `meta-ads/campanha-reels.md`. O antigo rascunho 120253921854120127 continua sem publicar.
