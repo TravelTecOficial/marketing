@@ -1,5 +1,11 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.13 — 02/12/2026
+- Reels 03 (motion graphic do Social Media da Travel Tec para agências de viagens) montado no Reels Studio (`Documents/Motion/social01`) e APROVADO pelo Daniel. Render: `Motion/social01/render/social01_reels.mp4` (44 s); cópia em `Motion-graphics/Social/social01_reels.mp4` (fora do git).
+- Antes/depois com o flyer "Elas Viajam Peru" da operadora e o carrossel de 8 slides feito pela Travel Tec; vídeo do carrossel em `Motion-graphics/Social/carrossel-peru.mp4` (fora do git).
+- Vídeos de pessoas trocados pelos escolhidos pelo Daniel (`Social/videos`). Música provisória: a mesma do Reels 02.
+- Narração e status em `instagram/organico/reels-03-social-media-narracao.md`. Ainda não publicado.
+
 ## v2026.12.12 — 02/12/2026
 - Reels 02 (motion graphic "Seu cliente não compra viagem em portal", venda de site para agência de viagens) montado no Reels Studio (`Documents/Motion/site01`) e APROVADO pelo Daniel. Render: `Motion/site01/render/site01_reels.mp4` (42 s); cópia em `Motion-graphics/Site-agencia/site01_reels.mp4` (fora do git).
 - Cena final do convite com a grade dos 23 logos de clientes (cartões em `Motion/site01/card*.png`, gerados por `reels-studio/ferramentas/cards_logos.py`). Sem afirmar número de sites (decisão do Daniel: são centenas).
