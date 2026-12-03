@@ -21,6 +21,15 @@ Conta: CA - Travel Tec (5939286069506504). Página Travel Tec / IG @traveltec_.
 
 Anúncio 01: título "O ChatGPT indica a sua agência de viagens?", botão Saiba mais. Vídeo enviado pela biblioteca de mídia do site (`/wp-content/uploads/2026/12/reels-01-chatgpt-traveltec.mp4`, mídia 13794) e importado na Meta por URL.
 
+## Carrosséis do diagnóstico no grupo 01 (03/12/2026)
+Ativados com OK do Daniel, no mesmo grupo do Reels 01 (sem mexer em verba ou público). Link: página do diagnóstico; botão Saiba mais; título dos cards "Faça o diagnóstico gratuito". Imagens em `meta-ads/criativos/carrosseis-diagnostico/`.
+
+| Anúncio | ID | Criativo | utm_content |
+|---|---|---|---|
+| Carrossel 01 - Pergunte ao ChatGPT | 120253954264490127 | 1779860983091267 | carrossel01_pergunte |
+| Carrossel 02 - Invisível para a IA | 120253954265710127 | 1703401157835287 | carrossel02_invisivel |
+| Carrossel 03 - Vive de indicação | 120253954265960127 | 2416568689153482 | carrossel03_indicacao |
+
 ## Conversão do diagnóstico (03/12/2026)
 - GTM v197: tag `04 - Leads - Meta - Pixel - SubmitApplication (Diagnóstico IA)` dispara o evento padrão **SubmitApplication** no pixel 1665730427173847 quando o dataLayer recebe `diagnostico_ia_resultado` com `diagnostico_status = ok` (gatilho 379, variável 378).
 - O evento `Lead` do pixel é genérico (formulários, WhatsApp, generate_lead) e não serve para medir o diagnóstico.
