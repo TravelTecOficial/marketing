@@ -1,4 +1,4 @@
-# Meta Ads — Criativos novos para o diagnóstico de IA (PROPOSTA, aguardando OK do Daniel)
+# Meta Ads — Criativos novos para o diagnóstico de IA (SUPERADO: o vídeo 2 e o carrossel ficam com a thread "Criar Reels orgânicos da Travel Tec")
 
 Objetivo: comparar com o Reels 01 (ChatGPT) no mesmo grupo e mesma página (`/diagnostico-ia-agencia-de-viagens/`).
 Dado de partida (Reels 01, até 03/12/2026): 793 reproduções, tempo médio 3 s, só 9% chega a 25% do vídeo. O começo precisa prender nos 2 primeiros segundos.
