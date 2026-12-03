@@ -1,5 +1,10 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.16 — 03/12/2026
+- GTM v197: evento Meta `SubmitApplication` quando o diagnóstico de IA termina com status ok (sinal de conversão do diagnóstico). A versão também publicou o Click to Chat no generate_lead/Meta Lead, que estava em rascunho.
+- Meta: campanha dos Reels de R$ 15 para R$ 45/dia; grupo 01 com sugestão de público (admins de página de viagens e turismo, donos de pequenas empresas, reservas e agentes de viagens).
+- Proposta de vídeo 2 e carrossel para teste: `meta-ads/criativos-teste-diagnostico.md` (aguardando OK).
+
 ## v2026.12.15 — 02/12/2026
 - Meta Ads: campanha única dos Reels `[BRASIL] - [REELS TRAVEL TEC] - Tráfego`, R$ 15/dia na campanha, sem data de término, um grupo por Reels. Grupo 01 (Reels ChatGPT → página do diagnóstico) ATIVADO com OK do Daniel. Doc em `meta-ads/campanha-reels.md`.
 - GA4: público de remarketing `[SITE] [DIAGNOSTICO IA] 540`; site todo via `All Users`.

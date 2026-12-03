@@ -73,3 +73,6 @@ Rascunho do Meta 120253921854120127 segue sem publicar.
 
 ## Anúncios Meta dos Reels (02/12/2026)
 Campanha única `[BRASIL] - [REELS TRAVEL TEC] - Tráfego` (120253942133480127), R$ 15/dia, sem término, um grupo por Reels. Grupo 01 (ChatGPT → diagnóstico) ATIVO. Grupos 02-04 entram um por dia, após revisar a página. Remarketing GA4: `[SITE] [DIAGNOSTICO IA] 540` + `All Users`. Detalhes em `meta-ads/campanha-reels.md`. O antigo rascunho 120253921854120127 continua sem publicar.
+
+## Ajustes de 03/12/2026
+Análise com o Daniel: campanha de Tráfego não mede o lead. Feito: evento Meta `SubmitApplication` no diagnóstico concluído (GTM v197), sugestão de público no grupo 01 e verba de R$ 45/dia. Propostas de vídeo 2 e carrossel em `meta-ads/criativos-teste-diagnostico.md` (aguardando OK). Detalhes em `meta-ads/campanha-reels.md`.

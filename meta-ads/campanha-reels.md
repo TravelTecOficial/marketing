@@ -5,9 +5,10 @@ Conta: CA - Travel Tec (5939286069506504). Página Travel Tec / IG @traveltec_.
 ## Campanha
 - Nome: `[BRASIL] - [REELS TRAVEL TEC] - Tráfego - R$15/dia` (id 120253942133480127)
 - Objetivo: Tráfego, otimizado para visualização da página de destino.
-- Orçamento: R$ 15/dia na campanha (Advantage+ / CBO), **sem data de término** (decisão do Daniel, 02/12/2026).
+- Orçamento: R$ 45/dia na campanha (Advantage+ / CBO) desde 03/12/2026 (era R$ 15; Daniel pediu mais volume nos primeiros dias), **sem data de término**. O nome da campanha ainda diz R$15/dia.
 - Estrutura aprovada pelo Daniel: **um grupo de anúncios por Reels** dentro desta mesma campanha; a Meta distribui a verba.
 - Público: Brasil, Advantage+ (sugestão 28-60 anos, mínimo 25). Posicionamentos Advantage+.
+- Sugestão de público (03/12/2026, não trava): Administradores de Página sobre Viagens e Turismo, Proprietários de pequenas empresas, Reservas e agentes de viagens. A opção de descrever o público em texto não aparece nesta conta; a busca só aceita termos.
 - UTM: `utm_source=meta&utm_medium=paid_social&utm_campaign=reels_traveltec&utm_content=reelsNN_<tema>`.
 
 ## Grupos
@@ -19,6 +20,13 @@ Conta: CA - Travel Tec (5939286069506504). Página Travel Tec / IG @traveltec_.
 | 04 | Agente SDR | página a revisar | pendente |
 
 Anúncio 01: título "O ChatGPT indica a sua agência de viagens?", botão Saiba mais. Vídeo enviado pela biblioteca de mídia do site (`/wp-content/uploads/2026/12/reels-01-chatgpt-traveltec.mp4`, mídia 13794) e importado na Meta por URL.
+
+## Conversão do diagnóstico (03/12/2026)
+- GTM v197: tag `04 - Leads - Meta - Pixel - SubmitApplication (Diagnóstico IA)` dispara o evento padrão **SubmitApplication** no pixel 1665730427173847 quando o dataLayer recebe `diagnostico_ia_resultado` com `diagnostico_status = ok` (gatilho 379, variável 378).
+- O evento `Lead` do pixel é genérico (formulários, WhatsApp, generate_lead) e não serve para medir o diagnóstico.
+- O pixel também recebe dados de triaseg.com.br.
+- A v197 também publicou o que estava em rascunho: `Click to Chat` (gatilho 377) dispara generate_lead (GA4), lead_dados e Meta Lead.
+- Próximo (com OK): campanha de Leads otimizando SubmitApplication; criativos novos em `meta-ads/criativos-teste-diagnostico.md`.
 
 ## Remarketing (GA4 355416194)
 - `[SITE] [DIAGNOSTICO IA] 540` — visitou a página do diagnóstico (criado 02/12/2026).
