@@ -30,6 +30,9 @@ Ativados com OK do Daniel, no mesmo grupo do Reels 01 (sem mexer em verba ou pú
 | Carrossel 02 - Invisível para a IA | 120253954265710127 | 1703401157835287 | carrossel02_invisivel |
 | Carrossel 03 - Vive de indicação | 120253954265960127 | 2416568689153482 | carrossel03_indicacao |
 
+## Reels 01 v2 no grupo 01 (04/12/2026)
+Aprovado pelo Daniel e ativado ao lado do Reels 01 e dos carrosséis. Novo gancho ("Pergunte ao ChatGPT qual agência de viagens ele indica na sua cidade. A sua aparece?"), narração completa regravada (`narracao02`). Vídeo no site: `/wp-content/uploads/2026/12/chatgpt02_reels.mp4`; vídeo Meta 1776294014500191 (28,5 s). Anúncio 120253968162400127, utm_content `reels01v2_pergunte`. Melhorias automáticas da Meta desligadas.
+
 ## Conversão do diagnóstico (03/12/2026)
 - GTM v197: tag `04 - Leads - Meta - Pixel - SubmitApplication (Diagnóstico IA)` dispara o evento padrão **SubmitApplication** no pixel 1665730427173847 quando o dataLayer recebe `diagnostico_ia_resultado` com `diagnostico_status = ok` (gatilho 379, variável 378).
 - O evento `Lead` do pixel é genérico (formulários, WhatsApp, generate_lead) e não serve para medir o diagnóstico.

@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.18 — 04/12/2026
+- Meta: Reels 01 v2 (novo gancho "Pergunte ao ChatGPT…", narração completa regravada) ATIVO no grupo 01, ao lado do Reels 01 e dos carrosséis, com OK do Daniel. UTM `reels01v2_pergunte`. Verba e público sem mudança.
+
 ## v2026.12.17 — 03/12/2026
 - Meta: 3 carrosséis do diagnóstico (Pergunte ao ChatGPT, Invisível para a IA, Vive de indicação) ATIVOS no grupo 01 da campanha dos Reels, ao lado do Reels 01, com OK do Daniel. Verba e público sem mudança. IDs e UTMs em `meta-ads/campanha-reels.md`.
 
