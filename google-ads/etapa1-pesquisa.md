@@ -79,3 +79,23 @@ Proposta (só com OK):
 - Criar no Ads: "Lead – Formulário" (principal) e "Lead – WhatsApp" (secundária no início).
 - No GTM: 2 tags de conversão do Ads (formulário no gatilho de envio; WhatsApp no gatilho de clique), com conversões otimizadas usando e-mail/telefone do formulário; passar `lead_type` (formulario/whatsapp) no `generate_lead`; testar no modo de visualização e só então publicar.
 - Rebaixar para secundária a conversão antiga e as de campanha inteligente.
+
+## 7. Revisão de 3 dias (04/12/2026)
+Período: 01/12 a 03/12 (campanha 24581918042).
+
+| Dia | Impr. | Cliques | Custo | Conv. |
+|---|---|---|---|---|
+| 01/12 | 1 | 0 | R$ 0,00 | 0 |
+| 02/12 | 35 | 6 | R$ 27,58 | 0 |
+| 03/12 | 50 | 2 | R$ 11,09 | 0 |
+| **Total** | **86** | **8** | **R$ 38,67** | **0** |
+
+CTR 9,3%, CPC médio R$ 4,83. No dia 02/12 o gasto passou de R$ 15 (o Google pode gastar até 2x o diário num dia; a média do mês fica no orçamento).
+
+Palavras com impressão: "site para agência de viagens" (frase) 64 impr./6 cliques/R$ 29,74; "site para agencia de turismo" (frase) 11/2/R$ 8,93; "marketing para agência de viagens" (frase) 9/0; "site para agência de viagens" (exata) 2/0.
+
+Termos de pesquisa visíveis: só 1 ("cvccorp com br", 1 clique, R$ 5,01). O resto fica oculto pelo Google (volume baixo).
+
+Negativas propostas ao Daniel (aguardando OK): "cvc" e "cvccorp" (frase). Busca de navegação para o site da CVC, não é agência de viagens procurando site.
+
+Leitura: base ainda pequena para decidir. Próxima revisão com 7 dias.

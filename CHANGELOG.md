@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.16 — 04/12/2026
+- Google Ads etapa 1: revisão de 3 dias em `google-ads/etapa1-pesquisa.md` (86 impr., 8 cliques, R$ 38,67, 0 conversões). Negativas "cvc"/"cvccorp" propostas, aguardando OK.
+
 ## v2026.12.15 — 02/12/2026
 - Meta Ads: campanha única dos Reels `[BRASIL] - [REELS TRAVEL TEC] - Tráfego`, R$ 15/dia na campanha, sem data de término, um grupo por Reels. Grupo 01 (Reels ChatGPT → página do diagnóstico) ATIVADO com OK do Daniel. Doc em `meta-ads/campanha-reels.md`.
 - GA4: público de remarketing `[SITE] [DIAGNOSTICO IA] 540`; site todo via `All Users`.
