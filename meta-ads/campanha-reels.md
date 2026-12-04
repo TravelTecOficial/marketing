@@ -38,7 +38,7 @@ Aprovado pelo Daniel e ativado ao lado do Reels 01 e dos carrosséis. Novo ganch
 - O evento `Lead` do pixel é genérico (formulários, WhatsApp, generate_lead) e não serve para medir o diagnóstico.
 - O pixel também recebe dados de triaseg.com.br.
 - A v197 também publicou o que estava em rascunho: `Click to Chat` (gatilho 377) dispara generate_lead (GA4), lead_dados e Meta Lead.
-- Teste 03/12/2026 (clique no WhatsApp da landing de sites): Meta Lead OK (pixel 200) e conversão Google Ads OK. GA4 generate_lead sai pelo servidor; confirmar no relatório de eventos.
+- Teste 03/12/2026 (clique no WhatsApp da landing de sites): Meta Lead OK (pixel 200) e conversão Google Ads OK. GA4 generate_lead confirmado no relatório de eventos de 03/12 (3 eventos no dia).
 - Próximo (com OK): campanha de Leads otimizando SubmitApplication; criativos novos em `meta-ads/criativos-teste-diagnostico.md`.
 
 ## Remarketing (GA4 355416194)
