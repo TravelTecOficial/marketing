@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.17 — 06/12/2026
+- Página do diagnóstico (13791) ajustada para celular, com OK do Daniel: formulário no topo (aparece na 1ª tela), hero antigo oculto, título "O que o ChatGPT fala da sua agência de viagens?", campo Site oculto, balões do Agente SDR e do WhatsApp ocultos só nesta página, campos e botão maiores no celular. Feito só com CSS da página via MCP do site (`iscas/diagnostico-celular.css`). Motivo: 367 visitas pagas (97% celular), 13 s de média, 2 leads.
+
 ## v2026.12.16 — 04/12/2026
 - Google Ads etapa 1: revisão de 3 dias em `google-ads/etapa1-pesquisa.md` (86 impr., 8 cliques, R$ 38,67, 0 conversões). Negativas "cvc"/"cvccorp" propostas, aguardando OK.
 

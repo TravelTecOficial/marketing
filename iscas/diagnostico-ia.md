@@ -43,3 +43,9 @@ Nome, agência de viagens, CADASTUR **ou** CNPJ, cidade, site, WhatsApp, e-mail.
 
 ## Pendências (Daniel)
 - OK para começar a construir.
+
+## Ajuste para celular (06/12/2026, v2026.12.17)
+- Dados de 02 a 06/12: 367 visitas pagas da Meta, 97% no celular, 13 s de média, 88% saem sem interagir, 2 leads. O formulário ficava a ~3.400 px do topo no celular.
+- Mudança aprovada pelo Daniel e publicada: formulário no topo, hero antigo oculto, título novo, campo Site oculto (continua no formulário, vai vazio), balões do SDR e do WhatsApp ocultos nesta página.
+- Como foi feito: `custom_css` da página 13791 pelo MCP do site (`elementor-update-page-settings` + `elementor-publish-document`), sem mexer no `_elementor_data`. CSS em `iscas/diagnostico-celular.css`. Desfazer: `elementor-manage-revisions` restore, revisão 13798 (estado anterior).
+- Observação: o H1 original ficou no hero oculto; o título visível é um h2 com texto via CSS. Se o tráfego orgânico importar, refazer na estrutura da página.
