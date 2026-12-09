@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.20 — 09/12/2026
+- Google Ads: análise de rastreamento de conversões e termos de busca (§9 de `google-ads/etapa1-pesquisa.md`). Só análise.
+
 ## v2026.12.19 — 09/12/2026
 - Google Ads: 3 palavras EXATAS de site adicionadas via n8n (OK do Daniel). CRM fica para depois. Ver `google-ads/etapa1-pesquisa.md` §8.
 

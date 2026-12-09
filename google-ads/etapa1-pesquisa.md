@@ -111,3 +111,12 @@ Aplicado com OK do Daniel (09/12):
 - Não aprovado: subir lance/orçamento.
 - 09/12 (OK do Daniel, via n8n "[TRAVEL TEC] Google Ads - keywords exatas sites" s816qy197IevTDm4): adicionadas EXATAS "sites para agências de viagens" (969524169992), "site para agência de turismo" (406750858770), "sites para agência de turismo" (872745805365). Grupo sistema/CRM: não agora (decisão do Daniel).
 - Ativas agora: exatas acima + "site para agência de viagens" [exata]; frase "site para agencia de turismo" e "marketing para agência de viagens".
+
+## 9. Rastreamento de conversões e termos (09/12/2026, só análise)
+- GTM publicado v197 TEM as tags do Ads: "Lead – Formulário (Sites)" (AW-11381663117/z496CLC5hMMdEI3LmbMq) e "Lead – WhatsApp (Sites)" (…/tXWNCNuchcMdEI3LmbMq).
+- No Ads as duas estão ativas e "principais", mas com categoria COMPRA e `include_in_conversions_metric = false`: não entram na coluna Conversões. Motivo provável: a meta "Compra" não está marcada como meta da conta/campanha.
+- 0 em "todas as conversões" nos últimos 30 dias também. Bate com o GA4 (google/cpc: 0 eventos-chave, 1 clique). Ou seja, nenhum lead real veio do Ads até agora, e mesmo que viesse não apareceria em Conversões.
+- Poluição: ações antigas de campanha inteligente/YouTube ainda entram no total ("Smart campaign ad clicks to call", "Calls from Smart Campaign Ads", "YouTube follow-on views"). "Enviar formulário de lead" ativa sem tag no GTM.
+- Diagnóstico de IA não é conversão do Google Ads (só Meta SubmitApplication); a campanha de Pesquisa leva para a landing de sites.
+- Termos 08–09/12: todos vieram da frase "site para agência de viagens", antes da pausa/negativas das 17h18. Ainda não há dados depois da mudança (atraso de algumas horas).
+Propostas (aguardando OK): mudar categoria das 2 conversões de Sites para "Enviar formulário de lead"/"Contato" e marcar como meta da campanha; rebaixar para secundária as de campanha inteligente/YouTube; testar 1 envio real de formulário e 1 clique no WhatsApp com Tag Assistant.
