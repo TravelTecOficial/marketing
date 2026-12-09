@@ -99,3 +99,13 @@ Termos de pesquisa visíveis: só 1 ("cvccorp com br", 1 clique, R$ 5,01). O res
 Negativas propostas ao Daniel (aguardando OK): "cvc" e "cvccorp" (frase). Busca de navegação para o site da CVC, não é agência de viagens procurando site.
 
 Leitura: base ainda pequena para decidir. Próxima revisão com 7 dias.
+
+## 8. Revisão de 9 dias e limpeza de termos (09/12/2026)
+Período 01/12 a 09/12: 286 impr., 25 cliques, R$ 134,47, 0 conversões (CTR 8,7%, CPC R$ 5,38). Parcela de impressões 20–43%, perda maior por classificação.
+
+Problema: "site para agência de viagens" (frase) levou 74% da verba e abria buscas de consumidor por nome/site de agências de viagens e operadoras (abreu, cvccorp, orinter, tvctravel, seguetur, queensberry etc.). Dos R$ 40 com termo visível, R$ 36 (89%) foram desperdício. A Travel Tec VENDE sites para agências de viagens: toda busca de consumidor ou de agência de viagens específica deve ser negativada.
+
+Aplicado com OK do Daniel (09/12):
+- 49 negativas na campanha: `www` e "com br"; nomes/domínios de agências de viagens e operadoras; `milhas`, `operadora`, `excursão/excursao`, `viajes`; exatas "agência/agencia/agencias de turismo" e "agência/agencia/agencias de viagens", "travel viagens".
+- Keyword "site para agência de viagens" (frase, 521910412982) PAUSADA; fica só a exata (406750858930).
+- Não aprovado: subir lance/orçamento.

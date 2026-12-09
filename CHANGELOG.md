@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.17 — 09/12/2026
+- Google Ads etapa 1: revisão de 9 dias (R$ 134,47, 25 cliques, 0 conversões). Com OK do Daniel: 49 negativas de busca de consumidor/agência de viagens específica e "site para agência de viagens" só exata (frase pausada). Detalhes em `google-ads/etapa1-pesquisa.md` §8.
+
 ## v2026.12.16 — 04/12/2026
 - Google Ads etapa 1: revisão de 3 dias em `google-ads/etapa1-pesquisa.md` (86 impr., 8 cliques, R$ 38,67, 0 conversões). Negativas "cvc"/"cvccorp" propostas, aguardando OK.
 

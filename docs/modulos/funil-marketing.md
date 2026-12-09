@@ -28,6 +28,7 @@ Resumo (01/12/2026):
 - Proposta: 1 campanha de pesquisa, 2 grupos (Site; Sistema/CRM), R$ 30/dia por 30 dias (≈ R$ 900).
 - Landing `/sites-para-agencias-de-viagens/` está pronta para receber tráfego (preço, portfólio, avaliações, formulário e WhatsApp).
 - **Bloqueio antes de ativar:** o Google Ads não recebe conversão de formulário nem de WhatsApp (não há tag de conversão do Ads no GTM).
+- 09/12/2026: revisão de 9 dias (R$ 134,47, 0 conversões). Busca de consumidor/agência de viagens específica levava a verba: 49 negativas aplicadas e "site para agência de viagens" agora só exata (OK do Daniel). Ver §8 do detalhe.
 
 ## Decisões
 - 01/12/2026: todo o marketing da Travel Tec fica em `C:\Users\User\Documents\Marketing` (pastas por tema); arquivos antigos copiados, originais mantidos.
