@@ -30,6 +30,7 @@ Resumo (01/12/2026):
 - **Bloqueio antes de ativar:** o Google Ads não recebe conversão de formulário nem de WhatsApp (não há tag de conversão do Ads no GTM).
 - 09/12/2026: revisão de 9 dias (R$ 134,47, 0 conversões). Busca de consumidor/agência de viagens específica levava a verba: 49 negativas aplicadas e "site para agência de viagens" agora só exata (OK do Daniel). Ver §8 do detalhe.
 - 09/12/2026: pesquisa DataForSEO de palavras-chave em `google-ads/palavras-chave-dataforseo-2026-12-09.md` (aplicado: 3 exatas de site; CRM não agora).
+- 09/12/2026: GTM v198 — conversão de formulário do Ads dispara no /obrigado vindo da landing de sites (testado). WhatsApp já funcionava. Ver §10 do detalhe.
 - Google Ads é operado pelo n8n (credencial "Google Ads - Cliente Ideal") quando o PC não está conectado.
 
 ## Decisões

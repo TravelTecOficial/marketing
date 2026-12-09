@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.22 — 09/12/2026
+- GTM v198 publicada: conversão Ads "Lead Formulário (Sites)" agora dispara ao abrir /obrigado vindo da landing de sites (testado: status 200). Conversão de formulário passou a contar uma por clique. §10 de `google-ads/etapa1-pesquisa.md`.
+
 ## v2026.12.21 — 09/12/2026
 - Google Ads: conversões de Sites corrigidas (categoria + metas), antigas fora do total, testes de WhatsApp (ok) e formulário (tag não dispara). §9 de `google-ads/etapa1-pesquisa.md`.
 

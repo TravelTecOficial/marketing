@@ -124,3 +124,10 @@ Aplicado 09/12 (OK do Daniel, via n8n):
 - "Lead – Formulário (Sites)" → categoria Enviar formulário de lead; "Lead – WhatsApp (Sites)" → Contato. As duas agora entram em Conversões (include_in_conversions_metric = true).
 - Metas da conta e da campanha: Formulário de lead e Contato (site) = sim; Ligações de anúncios e YouTube = não. "Enviar formulário de lead" antiga virou secundária. Ações de campanha inteligente/YouTube não aceitam edição pela API, mas saíram do total pelas metas.
 - Teste real (utm qa/teste): clique no WhatsApp disparou a conversão do Ads (googleadservices 200). Envio do formulário (2 leads "TESTE Claude - ignorar") NÃO mostrou disparo da conversão do Ads: o Elementor redireciona para /obrigado e a tag não sai antes. Proposta: disparar "Lead – Formulário (Sites)" na visualização de /obrigado/ vinda da landing de sites (ajuste no GTM, aguardando OK).
+
+## 10. Correção da conversão de formulário (09/12/2026, OK do Daniel)
+- Problema: o acionador "LEAD - Envio de formulário" não disparava a tag do Ads antes do redirecionamento do Elementor para /obrigado/.
+- GTM v198 "Ads Lead Formulario no /obrigado (landing sites)": novo acionador "LEAD - Obrigado vindo da landing de sites" (Exibição de página; Page Path contém /obrigado E Referrer contém sites-para-agencias-de-viagens), adicionado à tag "05 - Google Ads - Conversão - Lead Formulário (Sites)". Variável Referrer ativada.
+- Teste (landing → /obrigado, utm teste/qa): googleadservices pagead/conversion/11381663117 com label z496CLC5hMMdEI3LmbMq, status 200.
+- Conversão 7925210288 passou a contar **uma por clique** (evita duplicar), via n8n.
+- Observação: o GTM é servido pelo proxy /nsol/ com cache de 15 min no navegador.
