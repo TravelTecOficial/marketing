@@ -29,6 +29,7 @@ Resumo (01/12/2026):
 - Landing `/sites-para-agencias-de-viagens/` está pronta para receber tráfego (preço, portfólio, avaliações, formulário e WhatsApp).
 - **Bloqueio antes de ativar:** o Google Ads não recebe conversão de formulário nem de WhatsApp (não há tag de conversão do Ads no GTM).
 - 09/12/2026: revisão de 9 dias (R$ 134,47, 0 conversões). Busca de consumidor/agência de viagens específica levava a verba: 49 negativas aplicadas e "site para agência de viagens" agora só exata (OK do Daniel). Ver §8 do detalhe.
+- 09/12/2026: pesquisa DataForSEO de palavras-chave em `google-ads/palavras-chave-dataforseo-2026-12-09.md` (proposta aguardando OK).
 
 ## Decisões
 - 01/12/2026: todo o marketing da Travel Tec fica em `C:\Users\User\Documents\Marketing` (pastas por tema); arquivos antigos copiados, originais mantidos.

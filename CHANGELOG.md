@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.18 — 09/12/2026
+- Pesquisa de palavras-chave no DataForSEO para quem compra site/sistema para agência de viagens: `google-ads/palavras-chave-dataforseo-2026-12-09.md`. Proposta, nada aplicado.
+
 ## v2026.12.17 — 09/12/2026
 - Google Ads etapa 1: revisão de 9 dias (R$ 134,47, 25 cliques, 0 conversões). Com OK do Daniel: 49 negativas de busca de consumidor/agência de viagens específica e "site para agência de viagens" só exata (frase pausada). Detalhes em `google-ads/etapa1-pesquisa.md` §8.
 
