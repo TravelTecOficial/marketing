@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.19 — 09/12/2026
+- Google Ads: 3 palavras EXATAS de site adicionadas via n8n (OK do Daniel). CRM fica para depois. Ver `google-ads/etapa1-pesquisa.md` §8.
+
 ## v2026.12.18 — 09/12/2026
 - Pesquisa de palavras-chave no DataForSEO para quem compra site/sistema para agência de viagens: `google-ads/palavras-chave-dataforseo-2026-12-09.md`. Proposta, nada aplicado.
 

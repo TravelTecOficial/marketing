@@ -109,3 +109,5 @@ Aplicado com OK do Daniel (09/12):
 - 49 negativas na campanha: `www` e "com br"; nomes/domínios de agências de viagens e operadoras; `milhas`, `operadora`, `excursão/excursao`, `viajes`; exatas "agência/agencia/agencias de turismo" e "agência/agencia/agencias de viagens", "travel viagens".
 - Keyword "site para agência de viagens" (frase, 521910412982) PAUSADA; fica só a exata (406750858930).
 - Não aprovado: subir lance/orçamento.
+- 09/12 (OK do Daniel, via n8n "[TRAVEL TEC] Google Ads - keywords exatas sites" s816qy197IevTDm4): adicionadas EXATAS "sites para agências de viagens" (969524169992), "site para agência de turismo" (406750858770), "sites para agência de turismo" (872745805365). Grupo sistema/CRM: não agora (decisão do Daniel).
+- Ativas agora: exatas acima + "site para agência de viagens" [exata]; frase "site para agencia de turismo" e "marketing para agência de viagens".
