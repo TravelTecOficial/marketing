@@ -120,3 +120,7 @@ Aplicado com OK do Daniel (09/12):
 - Diagnóstico de IA não é conversão do Google Ads (só Meta SubmitApplication); a campanha de Pesquisa leva para a landing de sites.
 - Termos 08–09/12: todos vieram da frase "site para agência de viagens", antes da pausa/negativas das 17h18. Ainda não há dados depois da mudança (atraso de algumas horas).
 Propostas (aguardando OK): mudar categoria das 2 conversões de Sites para "Enviar formulário de lead"/"Contato" e marcar como meta da campanha; rebaixar para secundária as de campanha inteligente/YouTube; testar 1 envio real de formulário e 1 clique no WhatsApp com Tag Assistant.
+Aplicado 09/12 (OK do Daniel, via n8n):
+- "Lead – Formulário (Sites)" → categoria Enviar formulário de lead; "Lead – WhatsApp (Sites)" → Contato. As duas agora entram em Conversões (include_in_conversions_metric = true).
+- Metas da conta e da campanha: Formulário de lead e Contato (site) = sim; Ligações de anúncios e YouTube = não. "Enviar formulário de lead" antiga virou secundária. Ações de campanha inteligente/YouTube não aceitam edição pela API, mas saíram do total pelas metas.
+- Teste real (utm qa/teste): clique no WhatsApp disparou a conversão do Ads (googleadservices 200). Envio do formulário (2 leads "TESTE Claude - ignorar") NÃO mostrou disparo da conversão do Ads: o Elementor redireciona para /obrigado e a tag não sai antes. Proposta: disparar "Lead – Formulário (Sites)" na visualização de /obrigado/ vinda da landing de sites (ajuste no GTM, aguardando OK).

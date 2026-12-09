@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.21 — 09/12/2026
+- Google Ads: conversões de Sites corrigidas (categoria + metas), antigas fora do total, testes de WhatsApp (ok) e formulário (tag não dispara). §9 de `google-ads/etapa1-pesquisa.md`.
+
 ## v2026.12.20 — 09/12/2026
 - Google Ads: análise de rastreamento de conversões e termos de busca (§9 de `google-ads/etapa1-pesquisa.md`). Só análise.
 
