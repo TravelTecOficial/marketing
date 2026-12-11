@@ -4,6 +4,7 @@
 - Proposta de reposicionamento da campanha Meta para donos de agência de viagens: `meta-ads/proposta-reposicionamento-donos-agencia.md` (aguarda aprovação).
 - v2: reformulada com os 4 serviços (ChatGPT, Sites, Social Media, Agente SDR), 4 conjuntos de R$ 5/dia.
 - Ganchos aprovados; 8 vídeos com cartão "Dono de agência de viagens?" (9:16 e 1:1) prontos para revisão.
+- Carrosséis A ("está no ChatGPT?") e B ("indicada pela IA?") para donas de agência de viagens, aguardando OK.
 
 ## v2026.12.16 — 04/12/2026
 - Google Ads etapa 1: revisão de 3 dias em `google-ads/etapa1-pesquisa.md` (86 impr., 8 cliques, R$ 38,67, 0 conversões). Negativas "cvc"/"cvccorp" propostas, aguardando OK.

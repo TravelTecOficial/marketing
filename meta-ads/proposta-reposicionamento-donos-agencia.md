@@ -62,3 +62,9 @@ Uma campanha, 4 conjuntos (1 por serviço), R$ 5/dia cada = R$ 20/dia no total. 
 
 ## Vídeos com gancho (11/12/2026, ganchos aprovados pelo Daniel)
 Cartão azul-marinho com borda dourada nos 4 primeiros segundos, sobre os Reels aprovados. Arquivos na pasta do projeto `marketing/ganchos-donos/` (9:16 `reels-0x-*-donos.mp4` e 1:1 `quadrado-0x-*-donos.mp4`, prévia `previa-ganchos.jpg`). Aguardam OK visual antes de subir na Meta.
+
+## Carrosséis para donas de agência de viagens (11/12/2026)
+Pedido do Daniel: a maioria das clientes são mulheres donas de agência de viagens; chamada direta no card 1.
+- A: "Sua agência de viagens está no ChatGPT?" · B: "Sua agência de viagens está sendo indicada pela IA?" (cards 2 a 5 iguais, para testar só a chamada).
+- Card 1 com foto de gestora (quadro do Reels 04, mesma licença do vídeo), selo "Para quem tem agência de viagens", logo em todos os cards, menos texto, card 5 com "30 anos · mais de 160 agências de viagens atendidas".
+- Arquivos: pasta do projeto `marketing/carrosseis-donos/` (1080x1350). Gerador: `ferramentas/carrosseis-donos.js`. Aguardam OK.
