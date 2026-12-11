@@ -59,3 +59,6 @@ Uma campanha, 4 conjuntos (1 por serviço), R$ 5/dia cada = R$ 20/dia no total. 
 - Semana 1: otimiza visualização da página. Depois, quem gerar contato passa a otimizar conversão; quem não gerar nada sai e a verba vai para os outros.
 - Medição por serviço: custo por visita, custo por contato/diagnóstico, % de contatos com CNPJ de agência de viagens (CNAE 7911-2/00).
 - Os 5 anúncios atuais seriam pausados quando a nova campanha entrar no ar (com OK).
+
+## Vídeos com gancho (11/12/2026, ganchos aprovados pelo Daniel)
+Cartão azul-marinho com borda dourada nos 4 primeiros segundos, sobre os Reels aprovados. Arquivos na pasta do projeto `marketing/ganchos-donos/` (9:16 `reels-0x-*-donos.mp4` e 1:1 `quadrado-0x-*-donos.mp4`, prévia `previa-ganchos.jpg`). Aguardam OK visual antes de subir na Meta.
