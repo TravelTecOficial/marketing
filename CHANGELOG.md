@@ -3,6 +3,7 @@
 ## v2026.12.23 — 11/12/2026
 - Relatório diário de marketing no ar: fluxo n8n "Relatório diário de marketing" (8h, e-mail para o SAC + página única com histórico por dia). Analisa funil, mudanças, 3 ações, custo por lead por canal, leads por origem (inclusive WhatsApp sem origem) e alerta campanha parada ou limite de gastos do Meta.
 - GA4, Perfil da Empresa e alcance da conta do Instagram ficam prontos no fluxo e entram sozinhos quando as credenciais forem reconectadas.
+- (11/12) GA4 e Perfil da Empresa reconectados e no relatório. Perfil filtrado pelo título "Travel Tec" (a conta do Google gerencia perfis de clientes).
 
 ## v2026.12.16 — 04/12/2026
 - Google Ads etapa 1: revisão de 3 dias em `google-ads/etapa1-pesquisa.md` (86 impr., 8 cliques, R$ 38,67, 0 conversões). Negativas "cvc"/"cvccorp" propostas, aguardando OK.
