@@ -40,3 +40,22 @@ Regra: a primeira frase (tela + locução + 1ª linha do texto) chama o dono de 
 - Visita → diagnóstico (meta: ≥ 3%).
 - % de diagnósticos com CNAE 7911-2/00 (agência de viagens) no CNPJ: mede se é o público certo.
 - Tudo no relatório diário (tabela diagnostico_ia_agencias + pixel).
+
+
+---
+## v2 (11/12/2026): reformulada com os 4 serviços (pedido do Daniel)
+Uma campanha, 4 conjuntos (1 por serviço), R$ 5/dia cada = R$ 20/dia no total. Verba fixa por conjunto para cada serviço ter chance igual (hoje a Meta jogou 60% num só anúncio).
+
+| Serviço | Página | Gancho (1º segundo, tela + 1ª linha do texto) | Criativo base |
+|---|---|---|---|
+| ChatGPT | /diagnostico-ia-agencia-de-viagens/ | "Você tem agência de viagens? Pergunte ao ChatGPT quem ele indica na sua cidade." | Reels 01 v2 |
+| Sites | /sites-para-agencias-de-viagens/ | "Dono de agência de viagens: seu cliente pesquisa sua agência e só encontra um Instagram?" | Reels 02 |
+| Social Media | /servicos/redes-sociais/ | "Dono de agência de viagens: sem tempo para postar e o Instagram da agência parado?" | Reels 03 |
+| Agente SDR | /servicos/agentes-de-ia/ | "Dono de agência de viagens: o cliente pede cotação no WhatsApp à noite e ninguém responde?" | Reels 04 |
+
+- Texto de todos começa com: "Só para agências de viagens (com CNPJ)."
+- Produção: cartela "Para donos de agência de viagens" nos 2 primeiros segundos dos 4 Reels já aprovados (9:16 e 1:1).
+- Passo 0: 1 envio de teste ("qa / teste") em cada página para confirmar o evento no pixel (diagnóstico = SubmitApplication; demais = Lead).
+- Semana 1: otimiza visualização da página. Depois, quem gerar contato passa a otimizar conversão; quem não gerar nada sai e a verba vai para os outros.
+- Medição por serviço: custo por visita, custo por contato/diagnóstico, % de contatos com CNPJ de agência de viagens (CNAE 7911-2/00).
+- Os 5 anúncios atuais seriam pausados quando a nova campanha entrar no ar (com OK).
