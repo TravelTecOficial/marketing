@@ -13,7 +13,7 @@ Hoje: o ChatGPT é o canal que mais converte; no Google a Travel Tec só aparece
 | 1 | Google Ads (pesquisa) — "site para agência de viagens" | **No ar desde 01/12/2026 (R$ 15/dia, 30 dias)** |
 | 2 | Instagram (Meta Ads) — marca e público + públicos de remarketing | **Apelos de marca rejeitados (01/12); rascunho do Meta NÃO publicado. Novo desenho: diagnóstico grátis "O que o ChatGPT fala da sua agência de viagens"** — `iscas/diagnostico-ia.md` |
 | 3 | Duas iscas de diagnóstico gratuito (IAs/ChatGPT e Google Maps): piloto → páginas → fluxo 48 h | Não iniciada |
-| 4 | Relatório de evolução toda sexta às 8h (Artifact) + tarefa recorrente | Não iniciada |
+| 4 | Relatório de evolução: diário às 8h por e-mail + página (sexta com bloco semanal) | No ar (11/12/2026) |
 
 ## Regras
 - Uma etapa por vez, com aprovação do dono antes da próxima.
@@ -73,3 +73,13 @@ Rascunho do Meta 120253921854120127 segue sem publicar.
 
 ## Anúncios Meta dos Reels (02/12/2026)
 Campanha única `[BRASIL] - [REELS TRAVEL TEC] - Tráfego` (120253942133480127), R$ 15/dia, sem término, um grupo por Reels. Grupo 01 (ChatGPT → diagnóstico) ATIVO. Grupos 02-04 entram um por dia, após revisar a página. Remarketing GA4: `[SITE] [DIAGNOSTICO IA] 540` + `All Users`. Detalhes em `meta-ads/campanha-reels.md`. O antigo rascunho 120253921854120127 continua sem publicar.
+
+## Etapa 4 — Relatório diário de marketing (11/12/2026)
+- Fluxo n8n **"Relatório diário de marketing"** (`U7BowklAHnE3kibk`), publicado. Roda todo dia às 8h (America/Sao_Paulo) e pode ser rodado na hora pelo gatilho manual.
+- E-mail para o SAC com resumo (manchete, números de ontem, alertas, 3 ações) e botão para a página completa.
+- Página única de todos os dias: webhook GET `relatorio-marketing-…` no domínio `exec.traveltec.com.br` (link no e-mail; `?d=AAAA-MM-DD` abre outro dia). Sem login; o endereço é difícil de adivinhar e tem `noindex`. A página não mostra nome, e-mail nem telefone de lead.
+- Guarda um relatório por dia na tabela n8n `relatorio_diario_marketing` (`aaC4QuzutqJ4VV4r`), com métricas para comparar dias.
+- Fontes: Google Ads (credencial "Google Ads - Cliente Ideal"), Meta Ads e Instagram (credencial "Facebook Graph - Travel Tec Publicador"), Search Console ("Google account"), CRM Cliente Ideal (leads, inclusive WhatsApp sem origem) e diagnósticos (tabela `diagnostico_ia_agencias`).
+- Prontas, aguardando reconexão no n8n: GA4 (visitas por canal, inclusive Assistentes de IA, e páginas) pela credencial "Google Analytics account"; Perfil da Empresa pela "Google Business Profile account"; alcance da conta do Instagram precisa de token com `instagram_manage_insights`. Quando reconectar, a seção aparece sozinha.
+- Análise: onde o funil travou (7 dias), o que mudou e por quê (7 dias contra os 7 anteriores), 3 ações do dia com o custo de não fazer, onde vai o dinheiro (custo por lead por canal em 30 dias, sugestão só com OK do Daniel), alertas de campanha parada ou sem entrega e de limite de gastos da conta Meta. Sexta (Dia do Marketing) inclui o bloco da semana.
+- O relatório só lê dados: não altera campanha nem verba.
