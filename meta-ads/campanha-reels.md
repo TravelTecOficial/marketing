@@ -27,3 +27,5 @@ Anúncio 01: título "O ChatGPT indica a sua agência de viagens?", botão Saiba
 
 ## Regra
 Nenhuma campanha/grupo é ativado sem OK do Daniel.
+
+- (11/12/2026) Proposta de reposicionamento para donos de agência de viagens: [proposta-reposicionamento-donos-agencia.md](proposta-reposicionamento-donos-agencia.md) — aguarda OK.

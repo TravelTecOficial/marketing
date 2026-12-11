@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## 2026.12.24 (11/12/2026)
+- Proposta de reposicionamento da campanha Meta para donos de agência de viagens: `meta-ads/proposta-reposicionamento-donos-agencia.md` (aguarda aprovação).
+
 ## v2026.12.16 — 04/12/2026
 - Google Ads etapa 1: revisão de 3 dias em `google-ads/etapa1-pesquisa.md` (86 impr., 8 cliques, R$ 38,67, 0 conversões). Negativas "cvc"/"cvccorp" propostas, aguardando OK.
 
