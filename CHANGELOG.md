@@ -5,7 +5,7 @@
 - v2: reformulada com os 4 serviços (ChatGPT, Sites, Social Media, Agente SDR), 4 conjuntos de R$ 5/dia.
 - Ganchos aprovados; 8 vídeos com cartão "Dono de agência de viagens?" (9:16 e 1:1) prontos para revisão.
 - Carrosséis A ("está no ChatGPT?") e B ("indicada pela IA?") para donas de agência de viagens, aguardando OK.
-- Campanha "[DONOS DE AGÊNCIA DE VIAGENS]" montada em rascunho na Meta (4 conjuntos, 7 anúncios), não publicada.
+- Campanha "[DONOS DE AGÊNCIA DE VIAGENS]" montada em rascunho na Meta (4 conjuntos de R$ 6/dia, 7 anúncios), não publicada.
 
 ## v2026.12.16 — 04/12/2026
 - Google Ads etapa 1: revisão de 3 dias em `google-ads/etapa1-pesquisa.md` (86 impr., 8 cliques, R$ 38,67, 0 conversões). Negativas "cvc"/"cvccorp" propostas, aguardando OK.
