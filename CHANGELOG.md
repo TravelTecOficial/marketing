@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.19 — 12/12/2026
+- Blog: capas dos 10 posts aprovadas pelo Daniel. Textos ainda não escritos; nada publicado.
+
 ## v2026.12.18 — 12/12/2026
 - Blog: 10 imagens de capa (1600x840) para os posts da pauta, em `blog/capas/` (gerador em `blog/capas/fonte/`). Aguardando OK; nada publicado.
 

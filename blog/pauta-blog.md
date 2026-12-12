@@ -28,6 +28,6 @@ Links de CTA:
 - Social Media: /servicos/redes-sociais/
 - Agente SDR: /servicos/agentes-de-ia/
 
-Capas: `blog/capas/01..10-*.png` (1600x840, padrão dos carrosséis), v2026.12.18, aguardando OK.
+Capas: `blog/capas/01..10-*.png` (1600x840, padrão dos carrosséis), v2026.12.18, APROVADAS pelo Daniel em 12/12. Textos ainda não escritos.
 
 Próximo passo após OK: escrever o post 1 (padrão Rank Math), mostrar, e só então publicar pelo MCP do site.
