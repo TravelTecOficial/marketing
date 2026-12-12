@@ -69,8 +69,8 @@ Pedido do Daniel: a maioria das clientes são mulheres donas de agência de viag
 - Card 1 com foto de gestora (quadro do Reels 04, mesma licença do vídeo), selo "Para quem tem agência de viagens", logo em todos os cards, menos texto, card 5 com "30 anos · mais de 160 agências de viagens atendidas".
 - Arquivos: pasta do projeto `marketing/carrosseis-donos/` (1080x1350). Gerador: `ferramentas/carrosseis-donos.js`. Aguardam OK.
 
-## Campanha em rascunho (12/12/2026) — NÃO publicada
-Campanha `[BRASIL] - [DONOS DE AGÊNCIA DE VIAGENS] - Tráfego - 4 serviços - R$24/dia` (id 120254076124780127), em rascunho no Gerenciador. Nada no ar, nada gasto.
+## Campanha publicada (12/12/2026, OK do Daniel "Publicar")
+Campanha `[BRASIL] - [DONOS DE AGÊNCIA DE VIAGENS] - Tráfego - 4 serviços - R$24/dia` (id 120254076124780127), publicada em 12/12 ~01:35 UTC com OK do Daniel; 6 anúncios em análise da Meta. Campanha antiga REELS segue a R$ 20/dia (não pausada).
 | Conjunto (BR, 25+, Advantage+, visualização de página) | Anúncios |
 |---|---|
 | 01 - ChatGPT | Reels 01, Carrossel A, Carrossel B |
@@ -79,4 +79,4 @@ Campanha `[BRASIL] - [DONOS DE AGÊNCIA DE VIAGENS] - Tráfego - 4 serviços - R
 | 04 - Agente SDR | Reels 04 |
 - UTM: `utm_source=meta&utm_medium=paid_social&utm_campaign=donos_agencia&utm_content=<anúncio>`.
 - Orçamento: R$ 6/dia por conjunto (R$ 24/dia), escolhido pelo Daniel em 12/12 (a Meta exige mínimo de R$ 5,62). Sem erros no rascunho.
-- Para publicar (só com OK): publicar, pausar os 5 anúncios antigos, 1 diagnóstico de teste.
+- Pendente: 1 diagnóstico de teste para confirmar SubmitApplication; pausar anúncios antigos só se o Daniel pedir.
