@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.18 — 12/12/2026
+- Blog: 10 imagens de capa (1600x840) para os posts da pauta, em `blog/capas/` (gerador em `blog/capas/fonte/`). Aguardando OK; nada publicado.
+
 ## v2026.12.17 — 12/12/2026
 - Blog: pauta de 10 posts para donos de agência de viagens em `blog/pauta-blog.md` (palavra-chave, objetivo, CTA). Aguardando OK; nada escrito nem publicado.
 
