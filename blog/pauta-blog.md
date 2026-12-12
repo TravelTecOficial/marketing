@@ -8,7 +8,7 @@ Já existe o post "Como conseguir clientes para agência de viagens" (posição 
 
 | # | Título | Palavra-chave (buscas/mês) | Objetivo | CTA |
 |---|---|---|---|---|
-| 1 | O que o ChatGPT responde quando pedem uma agência de viagens na sua cidade? | como aparecer no chatgpt (70, subiu de 10 para 170 em 12 meses) | Mostrar o problema da IA | Diagnóstico grátis |
+| 1 | Sua agência de viagens aparece quando o cliente pergunta ao ChatGPT? | como aparecer no chatgpt (70, subiu de 10 para 170 em 12 meses) | Mostrar o problema da IA | Diagnóstico grátis |
 | 2 | O que vimos em mais de 160 agências de viagens: 7 erros digitais que afastam clientes | erros agência de viagens (dado próprio, foco GEO) | Autoridade; conteúdo que a IA cita | Diagnóstico grátis |
 | 3 | Como abrir uma agência de viagens: o checklist digital (CNPJ, CADASTUR, site e Google) | como abrir agência de viagens (320) | Pegar quem está começando | Sites |
 | 4 | Agente de viagens em home office: como passar confiança sem loja física | como ser agente de viagens (110) + agência de viagens home office (50) | Dor da credibilidade | Sites |

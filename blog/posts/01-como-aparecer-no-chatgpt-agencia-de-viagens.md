@@ -1,10 +1,10 @@
-# Post 1 — O que o ChatGPT responde quando pedem uma agência de viagens na sua cidade?
+# Post 1 — Sua agência de viagens aparece quando o cliente pergunta ao ChatGPT?
 
 Status: **rascunho para aprovação do Daniel (12/12/2026). Não publicado.**
 
 ## Dados de SEO (Rank Math)
 - **Palavra-chave foco:** como aparecer no ChatGPT (70 buscas/mês, subiu de 10 para 170 em 12 meses)
-- **H1:** O que o ChatGPT responde quando pedem uma agência de viagens na sua cidade?
+- **H1:** Sua agência de viagens aparece quando o cliente pergunta ao ChatGPT?
 - **SEO title (54 car.):** Como aparecer no ChatGPT: guia para agência de viagens
 - **Meta description (153 car.):** Seu cliente pergunta ao ChatGPT qual agência de viagens contratar. Veja como aparecer no ChatGPT e faça o diagnóstico gratuito da sua agência de viagens.
 - **Slug:** /como-aparecer-no-chatgpt-agencia-de-viagens/
@@ -110,7 +110,7 @@ Depende de quanto falta ajustar e de quando a IA volta a ler essas fontes. Não 
 | Palavra-chave na meta description | OK | |
 | Palavra-chave no início do texto | OK | 2º parágrafo |
 | Palavra-chave em H2 | OK | "Como aparecer no ChatGPT: 3 passos..." |
-| Palavra-chave no H1 | OK (decisão) | Daniel decidiu manter o título da capa (12/12) |
+| Palavra-chave no H1 | OK (decisão) | H1 escolhido pelo Daniel (12/12); capa refeita com o mesmo título |
 | Tamanho (~800+ palavras) | OK | ~860 palavras |
 | Links internos | OK | diagnóstico e landing de sites |
 | Links externos confiáveis | OK | OpenAI, Google, CADASTUR |

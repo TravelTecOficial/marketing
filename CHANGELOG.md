@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.21 — 12/12/2026
+- Blog: novo título do post 1 (escolhido pelo Daniel) "Sua agência de viagens aparece quando o cliente pergunta ao ChatGPT?"; capa 01 refeita. Não publicado.
+
 ## v2026.12.20 — 12/12/2026
 - Blog: post 1 "Como aparecer no ChatGPT" escrito (Rank Math) em `blog/posts/01-como-aparecer-no-chatgpt-agencia-de-viagens.md`. Aguardando OK; não publicado.
 

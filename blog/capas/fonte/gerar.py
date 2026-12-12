@@ -60,7 +60,7 @@ def confianca():
     return '<div class="card"><div style="display:flex;gap:18px;align-items:center"><div style="width:76px;height:76px;border-radius:50%;background:#0b1f3f;color:#E8B46A;font-size:34px;font-weight:800;display:flex;align-items:center;justify-content:center">AV</div><div><div style="font-size:28px;font-weight:800">Sua Agência de Viagens</div><div class="stars" style="font-size:22px">★★★★★ <span style="color:#0b1f3f;letter-spacing:0">4,9 no Google</span></div></div></div>'+checklist([('Site com CNPJ e CADASTUR',True),('Avaliações de clientes',True),('Endereço e WhatsApp oficiais',True)])[18:-6]+'</div>'
 
 posts=[
- ('01-chatgpt-indica','Diagnóstico gratuito','O que o <em>ChatGPT</em> responde quando pedem uma agência de viagens na sua cidade?',chat_ia()),
+ ('01-chatgpt-indica','Diagnóstico gratuito','Sua agência de viagens aparece quando o cliente pergunta ao <em>ChatGPT</em>?',chat_ia()),
  ('02-erros-160-agencias','Dados da Travel Tec','<em>7 erros digitais</em> que afastam clientes da agência de viagens',erros()),
  ('03-abrir-agencia','Começando do zero','Como abrir uma agência de viagens: o <em>checklist digital</em>',checklist([('CNPJ ativo',True),('CADASTUR',True),('Site próprio',False),('Google Maps',False),('WhatsApp Business',False)])),
  ('04-home-office','Agente de viagens em home office','Como passar <em>confiança</em> sem loja física',confianca()),
