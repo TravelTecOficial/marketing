@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.23 — 12/12/2026
+- Blog: capa do post 1 definida como imagem destacada (mídia 13808). Novo fluxo n8n tpxNJ5vzVzSV1Ad5: Google Drive → mídia do WP → imagem destacada.
+
 ## v2026.12.22 — 12/12/2026
 - Blog: post 1 publicado (WP 13807) via n8n, credencial "WordPress - Travel Tec". Capa e campos do Rank Math ainda pendentes.
 
