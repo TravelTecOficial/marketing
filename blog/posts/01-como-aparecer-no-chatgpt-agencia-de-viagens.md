@@ -110,7 +110,7 @@ Depende de quanto falta ajustar e de quando a IA volta a ler essas fontes. Não 
 | Palavra-chave na meta description | OK | |
 | Palavra-chave no início do texto | OK | 2º parágrafo |
 | Palavra-chave em H2 | OK | "Como aparecer no ChatGPT: 3 passos..." |
-| Palavra-chave no H1 | Ajustar | H1 mantém o título da capa aprovada; pode virar "Como aparecer no ChatGPT: o que ele responde sobre a sua agência de viagens" |
+| Palavra-chave no H1 | OK (decisão) | Daniel decidiu manter o título da capa (12/12) |
 | Tamanho (~800+ palavras) | OK | ~860 palavras |
 | Links internos | OK | diagnóstico e landing de sites |
 | Links externos confiáveis | OK | OpenAI, Google, CADASTUR |
