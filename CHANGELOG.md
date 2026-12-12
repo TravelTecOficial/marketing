@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.22 — 12/12/2026
+- Blog: post 1 publicado (WP 13807) via n8n, credencial "WordPress - Travel Tec". Capa e campos do Rank Math ainda pendentes.
+
 ## v2026.12.21 — 12/12/2026
 - Blog: novo título do post 1 (escolhido pelo Daniel) "Sua agência de viagens aparece quando o cliente pergunta ao ChatGPT?"; capa 01 refeita. Não publicado.
 

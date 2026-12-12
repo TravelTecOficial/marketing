@@ -1,6 +1,6 @@
 # Post 1 — Sua agência de viagens aparece quando o cliente pergunta ao ChatGPT?
 
-Status: **rascunho para aprovação do Daniel (12/12/2026). Não publicado.**
+Status: **PUBLICADO 12/12/2026** em https://traveltec.com.br/como-aparecer-no-chatgpt-agencia-de-viagens/ (post 13807, categoria Presença Digital), via n8n (credencial WordPress - Travel Tec). Pendente: imagem destacada e campos do Rank Math (a REST não grava).
 
 ## Dados de SEO (Rank Math)
 - **Palavra-chave foco:** como aparecer no ChatGPT (70 buscas/mês, subiu de 10 para 170 em 12 meses)
