@@ -23,6 +23,7 @@
 - `iscas/` — diagnósticos gratuitos (IAs e Google Maps)
 - `relatorios/` — análises GA4/GSC e relatório de sexta
 - `imagens/` — imagens e criativos
+- `blog/` — pauta e posts do blog (`pauta-blog.md`)
 
 ## Sistemas e IDs
 - Site: https://traveltec.com.br (WordPress; arquivos em `C:\Users\User\Documents\Clientes\Traveltec\wordpress`, ler o `CLAUDE.md` de lá antes de mexer no site). Cloudflare bloqueia bots: ler a página pelo Chrome; editar pelo MCP local "travel-tec-elementor".

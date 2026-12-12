@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.17 — 12/12/2026
+- Blog: pauta de 10 posts para donos de agência de viagens em `blog/pauta-blog.md` (palavra-chave, objetivo, CTA). Aguardando OK; nada escrito nem publicado.
+
 ## v2026.12.16 — 04/12/2026
 - Google Ads etapa 1: revisão de 3 dias em `google-ads/etapa1-pesquisa.md` (86 impr., 8 cliques, R$ 38,67, 0 conversões). Negativas "cvc"/"cvccorp" propostas, aguardando OK.
 
