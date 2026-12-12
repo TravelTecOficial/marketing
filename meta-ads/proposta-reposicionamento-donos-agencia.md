@@ -68,3 +68,15 @@ Pedido do Daniel: a maioria das clientes são mulheres donas de agência de viag
 - A: "Sua agência de viagens está no ChatGPT?" · B: "Sua agência de viagens está sendo indicada pela IA?" (cards 2 a 5 iguais, para testar só a chamada).
 - Card 1 com foto de gestora (quadro do Reels 04, mesma licença do vídeo), selo "Para quem tem agência de viagens", logo em todos os cards, menos texto, card 5 com "30 anos · mais de 160 agências de viagens atendidas".
 - Arquivos: pasta do projeto `marketing/carrosseis-donos/` (1080x1350). Gerador: `ferramentas/carrosseis-donos.js`. Aguardam OK.
+
+## Campanha em rascunho (12/12/2026) — NÃO publicada
+Campanha `[BRASIL] - [DONOS DE AGÊNCIA DE VIAGENS] - Tráfego - 4 serviços - R$20/dia` (id 120254076124780127), em rascunho no Gerenciador. Nada no ar, nada gasto.
+| Conjunto (BR, 25+, Advantage+, visualização de página) | Anúncios |
+|---|---|
+| 01 - ChatGPT | Reels 01, Carrossel A, Carrossel B |
+| 02 - Sites | Reels 02 |
+| 03 - Social Media | Reels 03 |
+| 04 - Agente SDR | Reels 04 |
+- UTM: `utm_source=meta&utm_medium=paid_social&utm_campaign=donos_agencia&utm_content=<anúncio>`.
+- Pendência da Meta: mínimo de R$ 5,62/dia por conjunto; com R$ 5 ela não publica. Aguarda decisão do Daniel sobre o orçamento.
+- Para publicar (só com OK): ajustar orçamento, publicar, pausar os 5 anúncios antigos, 1 diagnóstico de teste.
