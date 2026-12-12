@@ -1,5 +1,8 @@
 # CHANGELOG — Marketing da Travel Tec
 
+## v2026.12.20 — 12/12/2026
+- Blog: post 1 "Como aparecer no ChatGPT" escrito (Rank Math) em `blog/posts/01-como-aparecer-no-chatgpt-agencia-de-viagens.md`. Aguardando OK; não publicado.
+
 ## v2026.12.19 — 12/12/2026
 - Blog: capas dos 10 posts aprovadas pelo Daniel. Textos ainda não escritos; nada publicado.
 

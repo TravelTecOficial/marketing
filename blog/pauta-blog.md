@@ -30,4 +30,6 @@ Links de CTA:
 
 Capas: `blog/capas/01..10-*.png` (1600x840, padrão dos carrosséis), v2026.12.18, APROVADAS pelo Daniel em 12/12. Textos ainda não escritos.
 
+Post 1 escrito (v2026.12.20) em `blog/posts/`, aguardando OK.
+
 Próximo passo após OK: escrever o post 1 (padrão Rank Math), mostrar, e só então publicar pelo MCP do site.
